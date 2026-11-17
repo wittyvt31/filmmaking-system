@@ -112,7 +112,7 @@ cli
       timeout: 20_000,
     });
     const expression =
-      "import bpy,json; p=bpy.context.preferences.addons.get('cycles'); d=[]; q=p.preferences if p else None; [(setattr(q,'compute_device_type',t),q.get_devices(),d.extend([{'name':x.name,'type':x.type,'use':x.use} for x in q.devices if x.type==t])) for t in ['OPTIX','CUDA','HIP','METAL','ONEAPI']] if q else None; print('FILMIE_CAPABILITIES='+json.dumps({'version':bpy.app.version_string,'engines':[e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items],'cyclesDevices':d}))";
+      "import bpy,json; p=bpy.context.preferences.addons.get('cycles'); d=[]; q=p.preferences if p else None\nfor t in ['OPTIX','CUDA','HIP','METAL','ONEAPI']:\n if not q: break\n try:\n  setattr(q,'compute_device_type',t); q.get_devices(); d.extend([{'name':x.name,'type':x.type,'use':x.use} for x in q.devices if x.type==t])\n except Exception:\n  pass\nprint('FILMIE_CAPABILITIES='+json.dumps({'version':bpy.app.version_string,'engines':[e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items],'cyclesDevices':d}))";
     const capability =
       version.status === 0
         ? spawnSync(

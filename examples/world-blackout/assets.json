@@ -1,0 +1,1349 @@
+[
+  {
+    "assetId": "prop.cyber-console",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "assets/artifacts/b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c.glb",
+    "contentHash": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+    "metadata": {
+      "proceduralDefinitionSha256": "a02853b39b4696ddf4a588074af54ce0da8170ef5260b3f1b30819b25f6cd60a",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+      "conversionSha256": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+      "descriptorSha256": "721edfd1d09882466b425ef61bbce4da70769140f3ac1571125ddf0f4bb6cb9e",
+      "semanticHandles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": ["procedural-geometry", "articulation"],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": ["articulation"],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "override.slam",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "diagnosticReport": "../../renders/world-blackout/reports/049d86bcf6c647a1d5fdd958ee9d7fb73b1fa10ccc6c7f66d644d062c03dbb14.json"
+    },
+    "license": {
+      "name": "Filmie World Blackout asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.cyber-console",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": ["procedural-geometry", "articulation"],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": ["articulation"],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "override.slam",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [0, -0.11704624933829402, 1.3252599778836407],
+          "rotation": [0.9986295347545738, 0.05233595624294382, 0, 0]
+        },
+        "1": {
+          "position": [
+            -0.515932633569242, -0.03359035993213431, 1.323976462522457
+          ],
+          "rotation": [
+            0.976807083442103, 0.051192290031144935, -0.010881257153034717,
+            0.2076267550713758
+          ]
+        },
+        "2": {
+          "position": [-0.52, -0.024504950331736344, 1.3249313775505822],
+          "rotation": [
+            0.976807083442103, 0.051192290031144935, -0.010881257153034717,
+            0.2076267550713758
+          ]
+        },
+        "3": {
+          "position": [
+            0.515932633569242, -0.03359035993213431, 1.323976462522457
+          ],
+          "rotation": [
+            0.976807083442103, 0.051192290031144935, 0.010881257153034717,
+            -0.2076267550713758
+          ]
+        },
+        "4": {
+          "position": [0.52, -0.024504950331736344, 1.3249313775505822],
+          "rotation": [
+            0.976807083442103, 0.051192290031144935, 0.010881257153034717,
+            -0.2076267550713758
+          ]
+        },
+        "5": {
+          "position": [0, -0.10511198659387475, 1.3265143194428526],
+          "rotation": [0.9986295347545738, 0.05233595624294382, 0, 0]
+        },
+        "6": {
+          "position": [0, -0.1699796935928425, 1.092010203085173],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "7": {
+          "position": [0.04, 0.21921297380651325, 0.9203883290638978],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "8": {
+          "position": [0.04, 0.16451426956125823, 0.9261373945436188],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "9": {
+          "position": [0.04, 0.10981556531600317, 0.9318864600233396],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "10": {
+          "position": [0.04, 0.16399162724491995, 0.9211647850667773],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "11": {
+          "position": [-0.44, 0.22611538083451063, 1.0931176835039387],
+          "rotation": [0.963630453208623, -0.26723837607825685, 0, 0]
+        },
+        "12": {
+          "position": [-0.44, 0.1849123348417063, 1.0245442994477696],
+          "rotation": [0.963630453208623, -0.26723837607825685, 0, 0]
+        },
+        "13": {
+          "position": [-0.44, 0.17550477314761748, 0.935037328864625],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "14": {
+          "position": [0, 0.03, 0.89],
+          "rotation": [0.9986295347545738, -0.05233595624294383, 0, 0]
+        },
+        "15": {
+          "position": [0, 0, 0.07],
+          "rotation": [1, 0, 0, 0]
+        },
+        "16": {
+          "position": [0, 0, 0.43],
+          "rotation": [1, 0, 0, 0]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "override-slam",
+            "type": "revolute",
+            "parent": "part.lever_housing",
+            "child": "part.override_lever",
+            "axis": [1, 0, 0],
+            "parentTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "childTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "limits": {
+              "lower": -0.2,
+              "upper": 1.15
+            },
+            "defaultValue": 0,
+            "control": "override.slam"
+          },
+          {
+            "id": "screen-tilt",
+            "type": "revolute",
+            "parent": "part.display_arm",
+            "child": "part.display_center",
+            "axis": [1, 0, 0],
+            "parentTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "childTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "limits": {
+              "lower": -0.4,
+              "upper": 0.4
+            },
+            "defaultValue": 0,
+            "control": "screen.tilt"
+          }
+        ],
+        "controls": [
+          {
+            "id": "override.slam",
+            "handle": "override.slam",
+            "channel": "rotation",
+            "joints": ["override-slam"],
+            "defaultValue": 0
+          },
+          {
+            "id": "screen.tilt",
+            "handle": "screen.tilt",
+            "channel": "rotation",
+            "joints": ["screen-tilt"],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "chassis.obsidian",
+          "name": "chassis.obsidian"
+        },
+        {
+          "id": "glow.cyan",
+          "name": "glow.cyan"
+        },
+        {
+          "id": "glow.holo",
+          "name": "glow.holo"
+        },
+        {
+          "id": "glow.override",
+          "name": "glow.override"
+        },
+        {
+          "id": "trim.steel",
+          "name": "trim.steel"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-world-blackout",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "prop.power-reactor",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "assets/artifacts/cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c.glb",
+    "contentHash": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+    "metadata": {
+      "proceduralDefinitionSha256": "c02c9a4f108c806c55cbca9b466e1e929df80c66bc858c936d5230fc6e838ad9",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+      "conversionSha256": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+      "descriptorSha256": "a2c4b972ae646989f948c968d5239d1341b3a647e54e57384e867abadc81b20d",
+      "semanticHandles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": ["procedural-geometry", "articulation"],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": ["articulation"],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "gimbal.outer",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "diagnosticReport": "../../renders/world-blackout/reports/5f7c9478477f6675606863d656f7e47eeb8efa41ea13adc15a4cd3893efa823c.json"
+    },
+    "license": {
+      "name": "Filmie World Blackout asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.power-reactor",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": ["procedural-geometry", "articulation"],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": ["articulation"],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "gimbal.outer",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [0, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "1": {
+          "position": [0, 0, 3.17],
+          "rotation": [1, 0, 0, 0]
+        },
+        "2": {
+          "position": [0, 0, 3.9499999999999997],
+          "rotation": [1, 0, 0, 0]
+        },
+        "3": {
+          "position": [0, 0, 4.63],
+          "rotation": [1, 0, 0, 0]
+        },
+        "4": {
+          "position": [0, 0, 3.4000000000000004],
+          "rotation": [0.7071067811865476, 0, 0.7071067811865475, 0]
+        },
+        "5": {
+          "position": [0, 0, 1.3600000000000003],
+          "rotation": [0.7071067811865476, 0, 0.7071067811865475, 0]
+        },
+        "6": {
+          "position": [0, 0, 2.3800000000000003],
+          "rotation": [0.7071067811865476, 0, 0.7071067811865475, 0]
+        },
+        "7": {
+          "position": [0, 0, 2.3800000000000003],
+          "rotation": [0.7071067811865476, 0, 0, 0.7071067811865475]
+        },
+        "8": {
+          "position": [1.5, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "9": {
+          "position": [0, 1.5, 2.3800000000000003],
+          "rotation": [0.7071067811865476, 0, 0, 0.7071067811865475]
+        },
+        "10": {
+          "position": [0, -1.5, 2.3800000000000003],
+          "rotation": [0.7071067811865476, 0, 0, 0.7071067811865475]
+        },
+        "11": {
+          "position": [-1.5, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "12": {
+          "position": [0, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "13": {
+          "position": [-1.95, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "14": {
+          "position": [1.95, 0, 2.3800000000000003],
+          "rotation": [1, 0, 0, 0]
+        },
+        "15": {
+          "position": [0, 0, 0.4],
+          "rotation": [1, 0, 0, 0]
+        },
+        "16": {
+          "position": [0, 0, 0.18],
+          "rotation": [1, 0, 0, 0]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "inner-spin",
+            "type": "continuous",
+            "parent": "part.outer_gimbal",
+            "child": "part.inner_gimbal",
+            "axis": [0, 1, 0],
+            "parentTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "childTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "defaultValue": 0,
+            "control": "gimbal.inner"
+          },
+          {
+            "id": "outer-spin",
+            "type": "continuous",
+            "parent": "part.plinth",
+            "child": "part.outer_gimbal",
+            "axis": [0, 0, 1],
+            "parentTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "childTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "defaultValue": 0,
+            "control": "gimbal.outer"
+          },
+          {
+            "id": "rod-slam",
+            "type": "prismatic",
+            "parent": "part.crown",
+            "child": "part.control_rod",
+            "axis": [0, 0, -1],
+            "parentTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "childTransform": {
+              "position": [0, 0, 0],
+              "rotation": [1, 0, 0, 0]
+            },
+            "limits": {
+              "lower": 0,
+              "upper": 1.15
+            },
+            "defaultValue": 0,
+            "control": "rods.drop"
+          }
+        ],
+        "controls": [
+          {
+            "id": "gimbal.inner",
+            "handle": "gimbal.inner",
+            "channel": "rotation",
+            "joints": ["inner-spin"],
+            "defaultValue": 0
+          },
+          {
+            "id": "gimbal.outer",
+            "handle": "gimbal.outer",
+            "channel": "rotation",
+            "joints": ["outer-spin"],
+            "defaultValue": 0
+          },
+          {
+            "id": "rods.drop",
+            "handle": "rods.drop",
+            "channel": "position",
+            "joints": ["rod-slam"],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "reactor.amber",
+          "name": "reactor.amber"
+        },
+        {
+          "id": "reactor.copper",
+          "name": "reactor.copper"
+        },
+        {
+          "id": "reactor.cyan",
+          "name": "reactor.cyan"
+        },
+        {
+          "id": "reactor.steel",
+          "name": "reactor.steel"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-world-blackout",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "audio.cyber-score",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/cyber-score.wav",
+    "contentHash": "9c7728a17c0faf5073f3a54c255277028604e8183a58b4ac843b50a6560f2a88",
+    "metadata": {},
+    "license": {
+      "name": "Filmie World Blackout audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout-synth"
+    }
+  },
+  {
+    "assetId": "audio.keystrokes",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/keystrokes.wav",
+    "contentHash": "4075c557aab448d5bea8bfac3a3620440df7d2319427b7d7d334031fd7ab3052",
+    "metadata": {},
+    "license": {
+      "name": "Filmie World Blackout audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout-synth"
+    }
+  },
+  {
+    "assetId": "audio.breach-cascade",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/breach-cascade.wav",
+    "contentHash": "0e23d2632e4110ef655417bf80728b8814a208629721d0751d5074f414b57d84",
+    "metadata": {},
+    "license": {
+      "name": "Filmie World Blackout audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout-synth"
+    }
+  },
+  {
+    "assetId": "audio.power-overload",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/power-overload.wav",
+    "contentHash": "3431efe9e988021673317cb1d2f0ca8f7fe58c9fc4767082a2191e956dd4b21c",
+    "metadata": {},
+    "license": {
+      "name": "Filmie World Blackout audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout-synth"
+    }
+  },
+  {
+    "assetId": "audio.global-blackout",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/global-blackout.wav",
+    "contentHash": "d8752dd81a8649719b211bfabc3f6510a810c875236c0f48dc9d8ec4c09e2d8d",
+    "metadata": {},
+    "license": {
+      "name": "Filmie World Blackout audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout-synth"
+    }
+  }
+]

@@ -75,6 +75,75 @@ export function validateManifestSceneInstructions(
           'Scene camera movement must fit within its shot duration',
         );
       }
+      shot.scene.lights.forEach((light, lightIndex) => {
+        for (const [field, keys] of [
+          ['energyKeys', light.energyKeys],
+          ['colorKeys', light.colorKeys],
+          ['positionKeys', light.positionKeys],
+          ['targetKeys', light.targetKeys],
+        ] as const) {
+          keys?.forEach((key, keyIndex) => {
+            if (key.frame >= shot.durationFrames)
+              issue(
+                [
+                  'shots',
+                  shotIndex,
+                  'scene',
+                  'lights',
+                  lightIndex,
+                  field,
+                  keyIndex,
+                  'frame',
+                ],
+                'Light keyframe must be within the shot',
+              );
+          });
+        }
+      });
+      shot.scene.world?.materials.forEach((material, materialIndex) => {
+        for (const [field, keys] of [
+          ['colorKeys', material.colorKeys],
+          ['opacityKeys', material.opacityKeys],
+          ['emissionKeys', material.emissionKeys],
+        ] as const) {
+          keys?.forEach((key, keyIndex) => {
+            if (key.frame >= shot.durationFrames)
+              issue(
+                [
+                  'shots',
+                  shotIndex,
+                  'scene',
+                  'world',
+                  'materials',
+                  materialIndex,
+                  field,
+                  keyIndex,
+                  'frame',
+                ],
+                'Material keyframe must be within the shot',
+              );
+          });
+        }
+      });
+      shot.scene.world?.entities.forEach((entity, entityIndex) => {
+        entity.transformKeys?.forEach((key, keyIndex) => {
+          if (key.frame >= shot.durationFrames)
+            issue(
+              [
+                'shots',
+                shotIndex,
+                'scene',
+                'world',
+                'entities',
+                entityIndex,
+                'transformKeys',
+                keyIndex,
+                'frame',
+              ],
+              'World entity transform keyframe must be within the shot',
+            );
+        });
+      });
       shot.scene.characters.forEach((character, characterIndex) => {
         if ('poses' in character) {
           const { poses } = character;

@@ -167,9 +167,24 @@ def interpolate(owner, paths, keys, action_fcurves):
             continue
         for point in curve.keyframe_points:
             mode = modes[round(point.co.x)]
-            point.interpolation = {"linear": "LINEAR", "hold": "CONSTANT", "ease": "BEZIER"}[mode]
-            if mode == "ease":
+            if mode == "linear":
+                point.interpolation = "LINEAR"
+            elif mode == "hold":
+                point.interpolation = "CONSTANT"
+            elif mode == "ease":
+                point.interpolation = "BEZIER"
                 point.handle_left_type = point.handle_right_type = "AUTO_CLAMPED"
+            elif mode == "ease-in":
+                point.interpolation = "QUAD"
+                point.easing = "EASE_IN"
+            elif mode == "ease-out":
+                point.interpolation = "QUAD"
+                point.easing = "EASE_OUT"
+            elif mode == "ease-in-out":
+                point.interpolation = "QUAD"
+                point.easing = "EASE_IN_OUT"
+            else:
+                raise ValueError("Unsupported keyframe interpolation: " + mode)
         curve.update()
 
 

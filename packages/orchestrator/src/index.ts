@@ -341,6 +341,7 @@ function rendererAsset(asset: ResolvedAsset) {
     localPath: asset.localPath,
     contentHash: asset.contentHash,
     metadata: asset.metadata,
+    ...(asset.descriptor ? { descriptor: asset.descriptor } : {}),
   };
 }
 

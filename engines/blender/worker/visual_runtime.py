@@ -3,6 +3,8 @@ import math
 
 import bpy
 
+from animation_curves import action_fcurves, sample_track
+
 
 def image_asset(asset, data=False):
     image = bpy.data.images.load(asset["localPath"], check_existing=False)
@@ -22,6 +24,7 @@ def source(tree, socket, destination):
 def build_material(spec):
     material = bpy.data.materials.new(spec["id"])
     material["filmie_surface"] = True
+    material["filmie_material_id"] = spec["id"]
     color = (*spec["color"], 1.0)
     material.diffuse_color = (*spec["color"], spec.get("opacity", 1.0))
     material.roughness = spec["roughness"]
@@ -43,6 +46,31 @@ def build_material(spec):
     if "emission" in spec:
         shader.inputs["Emission Color"].default_value = (*spec["emission"]["color"], 1.0)
         shader.inputs["Emission Strength"].default_value = spec["emission"]["strength"]
+    base_node = None
+    if "colorKeys" in spec:
+        base_node = tree.nodes.new("ShaderNodeRGB")
+        base_node.name = "Filmie Base Color"
+        base_node.outputs[0].default_value = color
+        tree.links.new(base_node.outputs[0], shader.inputs["Base Color"])
+    alpha_node = None
+    if "opacityKeys" in spec:
+        alpha_node = tree.nodes.new("ShaderNodeValue")
+        alpha_node.name = "Filmie Opacity"
+        alpha_node.outputs[0].default_value = spec.get("opacity", 1.0)
+        tree.links.new(alpha_node.outputs[0], shader.inputs["Alpha"])
+    if "emissionKeys" in spec:
+        emit_color = tree.nodes.new("ShaderNodeRGB")
+        emit_color.name = "Filmie Emission Color"
+        emit_color.outputs[0].default_value = (
+            (*spec["emission"]["color"], 1.0) if "emission" in spec else (0.0, 0.0, 0.0, 1.0)
+        )
+        tree.links.new(emit_color.outputs[0], shader.inputs["Emission Color"])
+        emit_strength = tree.nodes.new("ShaderNodeValue")
+        emit_strength.name = "Filmie Emission Strength"
+        emit_strength.outputs[0].default_value = (
+            spec["emission"]["strength"] if "emission" in spec else 0.0
+        )
+        tree.links.new(emit_strength.outputs[0], shader.inputs["Emission Strength"])
     procedural = spec.get("procedural")
     if procedural:
         kind = procedural["kind"]
@@ -51,7 +79,10 @@ def build_material(spec):
         tree.links.new(coordinates.outputs["Generated"], pattern.inputs["Vector"])
         pattern.inputs["Scale"].default_value = procedural["scale"]
         palette = tree.nodes.new("ShaderNodeMixRGB")
-        palette.inputs[1].default_value = color
+        if base_node is not None:
+            tree.links.new(base_node.outputs[0], palette.inputs[1])
+        else:
+            palette.inputs[1].default_value = color
         palette.inputs[2].default_value = (*procedural["color"], 1.0)
         tree.links.new(pattern.outputs["Fac"], palette.inputs[0])
         tree.links.new(palette.outputs[0], shader.inputs["Base Color"])
@@ -77,12 +108,63 @@ def build_material(spec):
         elif slot == "opacity":
             alpha = tree.nodes.new("ShaderNodeMath")
             alpha.operation = "MULTIPLY"
-            alpha.inputs[1].default_value = spec.get("opacity", 1.0)
+            if alpha_node is not None:
+                tree.links.new(alpha_node.outputs[0], alpha.inputs[1])
+            else:
+                alpha.inputs[1].default_value = spec.get("opacity", 1.0)
             tree.links.new(sampler.outputs["Color"], alpha.inputs[0])
             tree.links.new(alpha.outputs[0], shader.inputs["Alpha"])
         else:
             tree.links.new(sampler.outputs["Color"], shader.inputs[slot.title()])
     return material
+
+
+def animate_materials(materials_spec, duration_frames):
+    by_id = {
+        mat.get("filmie_material_id"): mat
+        for mat in bpy.data.materials
+        if mat.get("filmie_surface") and mat.get("filmie_material_id")
+    }
+    mix_scalar = lambda a, b, t: a + (b - a) * t
+    mix_vec = lambda a, b, t: tuple(x + (y - x) * t for x, y in zip(a, b))
+    for spec in materials_spec:
+        has_keys = any(field in spec for field in ("colorKeys", "opacityKeys", "emissionKeys"))
+        if not has_keys:
+            continue
+        material = by_id.get(spec["id"])
+        if material is None or not material.node_tree:
+            continue
+        tree = material.node_tree
+        tree.animation_data_clear()
+        nodes = tree.nodes
+        base_node = nodes.get("Filmie Base Color")
+        alpha_node = nodes.get("Filmie Opacity")
+        emit_color = nodes.get("Filmie Emission Color")
+        emit_strength = nodes.get("Filmie Emission Strength")
+        for f in range(int(duration_frames)):
+            frame = f + 1
+            if "colorKeys" in spec and base_node is not None:
+                rgb = sample_track(spec["colorKeys"], f, lambda k: k["value"], mix_vec)
+                base_node.outputs[0].default_value = (*rgb, 1.0)
+                base_node.outputs[0].keyframe_insert(data_path="default_value", frame=frame)
+            if "opacityKeys" in spec and alpha_node is not None:
+                alpha_node.outputs[0].default_value = sample_track(
+                    spec["opacityKeys"], f, lambda k: float(k["value"]), mix_scalar
+                )
+                alpha_node.outputs[0].keyframe_insert(data_path="default_value", frame=frame)
+            if "emissionKeys" in spec and emit_color is not None and emit_strength is not None:
+                rgb = sample_track(spec["emissionKeys"], f, lambda k: k["color"], mix_vec)
+                strength = sample_track(
+                    spec["emissionKeys"], f, lambda k: float(k["strength"]), mix_scalar
+                )
+                emit_color.outputs[0].default_value = (*rgb, 1.0)
+                emit_color.outputs[0].keyframe_insert(data_path="default_value", frame=frame)
+                emit_strength.outputs[0].default_value = strength
+                emit_strength.outputs[0].keyframe_insert(data_path="default_value", frame=frame)
+        if tree.animation_data and tree.animation_data.action:
+            for curve in action_fcurves(tree.animation_data.action):
+                for point in curve.keyframe_points:
+                    point.interpolation = "LINEAR"
 
 
 def apply_material_style(scene, shading, settings):

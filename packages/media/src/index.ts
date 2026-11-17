@@ -432,7 +432,7 @@ function buildAssemblyArgs(
   const videoFilter = `${orderedSegments.join('')}concat=n=${orderedSegments.length}:v=1:a=0[vout];[vout]colorspace=all=bt709:iprimaries=bt709:itrc=bt709:ispace=bt709:irange=tv[v709]`;
   if (audioLabels.length > 1)
     filterSegments.push(
-      `${audioLabels.join('')}amix=inputs=${audioLabels.length}:duration=longest:dropout_transition=0,apad,atrim=duration=${seconds(timeline.durationFrames, policy)}[aout]`,
+      `${audioLabels.join('')}amix=inputs=${audioLabels.length}:duration=longest:dropout_transition=0:normalize=0,apad,atrim=duration=${seconds(timeline.durationFrames, policy)}[aout]`,
     );
 
   const args = ['-hide_banner', '-loglevel', 'error', ...inputArgs];
@@ -764,14 +764,21 @@ export class FfmpegMediaEngine implements MediaEngine {
       await mkdir(dirname(outputPath), { recursive: true });
       const inputPattern = join(inputDirectory, 'frame_%06d.png');
       const profile = policy.qualityProfile ?? 'preview';
-      const post = request.postProcessing ??
-        policy.qualityPostProcessing?.[profile] ?? {
-          glow:
-            profile === 'flat'
-              ? false
-              : (policy.qualityOverrides?.compositing ?? true),
-          finalGrade: false,
-        };
+      const defaultPost = {
+        glow:
+          profile === 'flat'
+            ? false
+            : (policy.qualityOverrides?.glow ??
+              policy.qualityOverrides?.compositing ??
+              true),
+        finalGrade: policy.qualityOverrides?.finalGrade ?? false,
+      };
+      const post = request.postProcessing ?? {
+        glow: policy.qualityPostProcessing?.[profile]?.glow ?? defaultPost.glow,
+        finalGrade:
+          policy.qualityPostProcessing?.[profile]?.finalGrade ??
+          defaultPost.finalGrade,
+      };
       const filters = [
         `scale=w=${policy.outputDimensions.width}:h=${policy.outputDimensions.height}:force_original_aspect_ratio=increase`,
         `crop=w=${policy.outputDimensions.width}:h=${policy.outputDimensions.height}`,

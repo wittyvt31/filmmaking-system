@@ -9,7 +9,10 @@ import {
   SceneCharacterSchema,
   SceneRetargetProfileSchema,
 } from './character.js';
-import { SkeletalClipSchema } from './skeletal-motion.js';
+import {
+  MotionInterpolationSchema,
+  SkeletalClipSchema,
+} from './skeletal-motion.js';
 import { SceneTransformSchema, UnitColorSchema } from './shared-internal.js';
 import { WorldSchema } from './world.js';
 import { ObjectInteractionSchema } from './interactions.js';
@@ -112,45 +115,115 @@ const ArticulatedControlTrackSchema = z
     }
   });
 
+const lightFrame = z.number().int().nonnegative().safe();
+const LightPointSchema = z
+  .object({
+    x: z.number().finite(),
+    y: z.number().finite(),
+    z: z.number().finite(),
+  })
+  .strict();
+
 const SceneLightBaseSchema = z.object({
   id: StableIdSchema,
-  position: z
-    .object({
-      x: z.number().finite(),
-      y: z.number().finite(),
-      z: z.number().finite(),
-    })
-    .strict(),
-  target: z
-    .object({
-      x: z.number().finite(),
-      y: z.number().finite(),
-      z: z.number().finite(),
-    })
-    .strict(),
+  position: LightPointSchema,
+  target: LightPointSchema,
   color: UnitColorSchema,
   energy: z.number().positive().max(100_000),
   shadows: z.boolean().optional(),
+  energyKeys: z
+    .array(
+      z
+        .object({
+          frame: lightFrame,
+          value: z.number().min(0).max(100_000),
+          interpolation: MotionInterpolationSchema.default('linear'),
+        })
+        .strict(),
+    )
+    .min(1)
+    .max(1024)
+    .optional(),
+  colorKeys: z
+    .array(
+      z
+        .object({
+          frame: lightFrame,
+          value: UnitColorSchema,
+          interpolation: MotionInterpolationSchema.default('linear'),
+        })
+        .strict(),
+    )
+    .min(1)
+    .max(1024)
+    .optional(),
+  positionKeys: z
+    .array(
+      z
+        .object({
+          frame: lightFrame,
+          value: LightPointSchema,
+          interpolation: MotionInterpolationSchema.default('linear'),
+        })
+        .strict(),
+    )
+    .min(1)
+    .max(1024)
+    .optional(),
+  targetKeys: z
+    .array(
+      z
+        .object({
+          frame: lightFrame,
+          value: LightPointSchema,
+          interpolation: MotionInterpolationSchema.default('linear'),
+        })
+        .strict(),
+    )
+    .min(1)
+    .max(1024)
+    .optional(),
 });
-const SceneLightSchema = z.discriminatedUnion('type', [
-  SceneLightBaseSchema.extend({
-    type: z.literal('area'),
-    size: z.number().positive().max(100),
-  }).strict(),
-  SceneLightBaseSchema.extend({
-    type: z.literal('point'),
-    radius: z.number().min(0).max(100),
-  }).strict(),
-  SceneLightBaseSchema.extend({
-    type: z.literal('spot'),
-    coneAngleRadians: z.number().positive().max(Math.PI),
-    blend: z.number().min(0).max(1).optional(),
-  }).strict(),
-  SceneLightBaseSchema.extend({
-    type: z.literal('sun'),
-    angularDiameterRadians: z.number().min(0).max(Math.PI),
-  }).strict(),
-]);
+const SceneLightSchema = z
+  .discriminatedUnion('type', [
+    SceneLightBaseSchema.extend({
+      type: z.literal('area'),
+      size: z.number().positive().max(100),
+    }).strict(),
+    SceneLightBaseSchema.extend({
+      type: z.literal('point'),
+      radius: z.number().min(0).max(100),
+    }).strict(),
+    SceneLightBaseSchema.extend({
+      type: z.literal('spot'),
+      coneAngleRadians: z.number().positive().max(Math.PI),
+      blend: z.number().min(0).max(1).optional(),
+    }).strict(),
+    SceneLightBaseSchema.extend({
+      type: z.literal('sun'),
+      angularDiameterRadians: z.number().min(0).max(Math.PI),
+    }).strict(),
+  ])
+  .superRefine((light, context) => {
+    for (const [field, keys] of [
+      ['energyKeys', light.energyKeys],
+      ['colorKeys', light.colorKeys],
+      ['positionKeys', light.positionKeys],
+      ['targetKeys', light.targetKeys],
+    ] as const) {
+      if (!keys) continue;
+      for (let i = 1; i < keys.length; i += 1) {
+        if (keys[i]!.frame <= keys[i - 1]!.frame) {
+          context.addIssue({
+            code: 'custom',
+            path: [field, i, 'frame'],
+            message:
+              'Light keyframes must be in strictly increasing frame order',
+          });
+        }
+      }
+    }
+  });
 
 export const ShotSceneSchema = z
   .object({

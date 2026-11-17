@@ -2,14 +2,24 @@ import type {
   CameraTarget,
   CompiledSceneInstruction,
   MotionVector as V,
+  RigidTransform,
 } from '@filmmaking/contracts';
 import { add, scale } from './camera-math.js';
 import {
+  coordinates,
+  scaleVector,
   sceneTransformPose,
   transformPoint,
   worldCollisionProxies,
   worldEntityTransforms,
 } from './collision.js';
+import {
+  mix,
+  mixVector,
+  quaternion,
+  sampleCurve,
+  slerp,
+} from './motion-math.js';
 import { composeTransform, rotateVector } from './rigid-transforms.js';
 import { prepareKinematics } from './spatial-constraints.js';
 
@@ -47,6 +57,52 @@ export function resolveSceneTargets(scene: TargetScene) {
   const objectTracks = new Map(
     scene.objectMotion?.map((t) => [t.objectId, t.poses]),
   );
+  const animatedWorldEntities = new Map(
+    (scene.world?.entities ?? [])
+      .filter((entity) => entity.transformKeys?.length)
+      .map((entity) => [entity.id, entity]),
+  );
+  const worldEntityPoseAt = (
+    id: string,
+    frame: number,
+  ): { pose: RigidTransform; scale: number } | undefined => {
+    const entity = scene.world?.entities.find((item) => item.id === id);
+    if (!entity) return undefined;
+    let localPose = sceneTransformPose(entity.transform);
+    let localScale = entity.transform.scale;
+    if (entity.transformKeys?.length) {
+      const positions = entity.transformKeys.map((key) => ({
+        time: key.frame,
+        interpolation: key.interpolation,
+        value: coordinates(key.transform.position),
+      }));
+      const rotations = entity.transformKeys.map((key) => ({
+        time: key.frame,
+        interpolation: key.interpolation,
+        value: quaternion(coordinates(key.transform.rotationDegrees)),
+      }));
+      const scales = entity.transformKeys.map((key) => ({
+        time: key.frame,
+        interpolation: key.interpolation,
+        value: key.transform.scale,
+      }));
+      localPose = {
+        position: sampleCurve(positions, frame, mixVector),
+        rotation: sampleCurve(rotations, frame, slerp),
+      };
+      localScale = sampleCurve(scales, frame, mix);
+    }
+    if (!entity.parentId) return { pose: localPose, scale: localScale };
+    const parent = worldEntityPoseAt(entity.parentId, frame);
+    if (!parent) return { pose: localPose, scale: localScale };
+    return {
+      pose: composeTransform(parent.pose, {
+        ...localPose,
+        position: scaleVector(localPose.position, parent.scale),
+      }),
+      scale: localScale * parent.scale,
+    };
+  };
   const simulated = new Set(
     scene.physics?.bodies
       .filter((b) => b.properties.mode !== 'static' || b.transitions.length)
@@ -61,7 +117,9 @@ export function resolveSceneTargets(scene: TargetScene) {
   };
   const staticProxies = worldCollisionProxies(scene.world).filter(
     (p) =>
-      !inherits(p.entityId, simulated) && !inherits(p.entityId, objectTracks),
+      !inherits(p.entityId, simulated) &&
+      !inherits(p.entityId, objectTracks) &&
+      !inherits(p.entityId, animatedWorldEntities),
   );
   const kinematics = new Map(
     scene.characters.flatMap((c) =>
@@ -122,7 +180,9 @@ export function resolveSceneTargets(scene: TargetScene) {
         );
       }
     } else if (world.has(id)) {
-      const entity = world.get(id)!;
+      const entity = inherits(id, animatedWorldEntities)
+        ? worldEntityPoseAt(id, frame)!
+        : world.get(id)!;
       pose = entity.pose;
       size = entity.scale;
     } else {

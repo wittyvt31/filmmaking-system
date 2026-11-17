@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "assetId": "prop.power-reactor",
+  "assetVersion": "1.0.0",
+  "kind": "articulated-assembly",
+  "materials": [
+    {
+      "id": "reactor.steel",
+      "color": [0.05, 0.06, 0.08],
+      "metallic": 0.85,
+      "roughness": 0.3
+    },
+    {
+      "id": "reactor.copper",
+      "color": [0.68, 0.36, 0.13],
+      "metallic": 0.88,
+      "roughness": 0.25
+    },
+    {
+      "id": "reactor.cyan",
+      "color": [0.02, 0.22, 0.35],
+      "metallic": 0.15,
+      "roughness": 0.2,
+      "emission": {
+        "color": [0.15, 0.84, 1.0],
+        "strength": 6.5
+      }
+    },
+    {
+      "id": "reactor.amber",
+      "color": [0.38, 0.16, 0.03],
+      "metallic": 0.2,
+      "roughness": 0.22,
+      "emission": {
+        "color": [1.0, 0.58, 0.14],
+        "strength": 8.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "id": "plinth-mesh",
+      "materialId": "reactor.steel",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 2.1,
+        "height": 0.36,
+        "segments": 32
+      }
+    },
+    {
+      "id": "plinth-glow-mesh",
+      "materialId": "reactor.cyan",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 1.65,
+        "height": 0.08,
+        "segments": 32
+      }
+    },
+    {
+      "id": "stator-pillar-mesh",
+      "materialId": "reactor.steel",
+      "shape": { "kind": "box", "dimensions": [0.36, 0.44, 4.4] }
+    },
+    {
+      "id": "crown-arch-mesh",
+      "materialId": "reactor.steel",
+      "shape": { "kind": "box", "dimensions": [4.3, 0.56, 0.32] }
+    },
+    {
+      "id": "outer-bar-mesh",
+      "materialId": "reactor.copper",
+      "shape": { "kind": "box", "dimensions": [3.0, 0.22, 0.22] }
+    },
+    {
+      "id": "outer-fin-mesh",
+      "materialId": "reactor.cyan",
+      "shape": { "kind": "box", "dimensions": [0.16, 0.42, 0.64] }
+    },
+    {
+      "id": "inner-bar-mesh",
+      "materialId": "reactor.steel",
+      "shape": { "kind": "box", "dimensions": [2.05, 0.2, 0.2] }
+    },
+    {
+      "id": "inner-fin-mesh",
+      "materialId": "reactor.amber",
+      "shape": { "kind": "box", "dimensions": [0.22, 0.34, 0.48] }
+    },
+    {
+      "id": "core-sphere-mesh",
+      "materialId": "reactor.amber",
+      "shape": { "kind": "sphere", "radius": 0.55, "segments": 24, "rings": 16 }
+    },
+    {
+      "id": "rod-mesh",
+      "materialId": "reactor.steel",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.14,
+        "height": 1.35,
+        "segments": 16
+      }
+    },
+    {
+      "id": "rod-tip-mesh",
+      "materialId": "reactor.cyan",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.16,
+        "height": 0.3,
+        "segments": 16
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "plinth",
+      "meshId": "plinth-mesh",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 0.18 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "plinth_glow",
+      "meshId": "plinth-glow-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 0.22 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "pillar_left",
+      "meshId": "stator-pillar-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": -1.95, "y": 0, "z": 2.2 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "pillar_right",
+      "meshId": "stator-pillar-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": 1.95, "y": 0, "z": 2.2 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "crown",
+      "meshId": "crown-arch-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 4.45 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "core_sphere",
+      "meshId": "core-sphere-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 2.2 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_gimbal",
+      "meshId": "outer-bar-mesh",
+      "parentId": "plinth",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 2.2 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_cross",
+      "meshId": "outer-bar-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 90 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_fin_east",
+      "meshId": "outer-fin-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": 1.5, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_fin_west",
+      "meshId": "outer-fin-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": -1.5, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_fin_north",
+      "meshId": "outer-fin-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": 0, "y": 1.5, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 90 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "outer_fin_south",
+      "meshId": "outer-fin-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": 0, "y": -1.5, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 90 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "inner_gimbal",
+      "meshId": "inner-bar-mesh",
+      "parentId": "outer_gimbal",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 90, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "inner_fin_top",
+      "meshId": "inner-fin-mesh",
+      "parentId": "inner_gimbal",
+      "transform": {
+        "position": { "x": 1.02, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "inner_fin_bot",
+      "meshId": "inner-fin-mesh",
+      "parentId": "inner_gimbal",
+      "transform": {
+        "position": { "x": -1.02, "y": 0, "z": 0 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "control_rod",
+      "meshId": "rod-mesh",
+      "parentId": "crown",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": -0.68 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    },
+    {
+      "id": "control_rod_tip",
+      "meshId": "rod-tip-mesh",
+      "parentId": "control_rod",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": -0.78 },
+        "rotationDegrees": { "x": 0, "y": 0, "z": 0 },
+        "scale": 1
+      }
+    }
+  ],
+  "handles": [
+    {
+      "id": "gimbal.outer",
+      "kind": "control-target",
+      "partId": "outer_gimbal",
+      "space": "local"
+    },
+    {
+      "id": "gimbal.inner",
+      "kind": "control-target",
+      "partId": "inner_gimbal",
+      "space": "local"
+    },
+    {
+      "id": "rods.drop",
+      "kind": "control-target",
+      "partId": "control_rod",
+      "space": "local"
+    }
+  ],
+  "joints": [
+    {
+      "id": "outer-spin",
+      "type": "continuous",
+      "parentPartId": "plinth",
+      "childPartId": "outer_gimbal",
+      "axis": [0, 0, 1],
+      "defaultValue": 0,
+      "controlId": "gimbal.outer"
+    },
+    {
+      "id": "inner-spin",
+      "type": "continuous",
+      "parentPartId": "outer_gimbal",
+      "childPartId": "inner_gimbal",
+      "axis": [0, 1, 0],
+      "defaultValue": 0,
+      "controlId": "gimbal.inner"
+    },
+    {
+      "id": "rod-slam",
+      "type": "prismatic",
+      "parentPartId": "crown",
+      "childPartId": "control_rod",
+      "axis": [0, 0, -1],
+      "limits": { "lower": 0, "upper": 1.15 },
+      "defaultValue": 0,
+      "controlId": "rods.drop"
+    }
+  ],
+  "capabilities": {
+    "assetClass": "prop",
+    "requirements": ["articulation"],
+    "mappings": [
+      {
+        "capability": "articulation",
+        "handle": "gimbal.outer",
+        "space": "local"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "filmie-world-blackout"
+  }
+}

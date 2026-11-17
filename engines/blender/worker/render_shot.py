@@ -15,9 +15,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from world_builder import build_world
 from camera_runtime import install_cameras
 from model_import import import_model
-from visual_runtime import apply_material_style, configure_environment
+from visual_runtime import animate_materials, apply_material_style, configure_environment
 from physics_backend import apply_physics_bake
-from animation_curves import action_fcurves
+from animation_curves import action_fcurves, motion_blend, sample_track
 from character_runtime import apply_poses, prepare_character
 from semantic_rig import RigCapabilityError, discover_controls, foot_ik, preflight_actions
 
@@ -132,6 +132,95 @@ def place_asset(root, transform, entity_id):
     root.scale = (float(transform["scale"]),) * 3
     root.name = entity_id
     root["filmie_entity_id"] = entity_id
+
+def animate_light(light_spec, light_object, light_data, duration_frames):
+    mix_scalar = lambda a, b, t: a + (b - a) * t
+    mix_vec = lambda a, b, t: tuple(x + (y - x) * t for x, y in zip(a, b))
+    point_vec = lambda k: tuple(float(k["value"][axis]) for axis in ("x", "y", "z"))
+    base_pos = tuple(float(light_spec["position"][axis]) for axis in ("x", "y", "z"))
+    base_tgt = tuple(float(light_spec["target"][axis]) for axis in ("x", "y", "z"))
+    has_energy = "energyKeys" in light_spec
+    has_color = "colorKeys" in light_spec
+    has_aim = "positionKeys" in light_spec or "targetKeys" in light_spec
+    previous_quat = None
+    if has_aim:
+        light_object.rotation_mode = "QUATERNION"
+    for f in range(duration_frames):
+        frame = f + 1
+        if has_energy:
+            light_data.energy = sample_track(
+                light_spec["energyKeys"], f, lambda k: float(k["value"]), mix_scalar
+            )
+            light_data.keyframe_insert(data_path="energy", frame=frame)
+        if has_color:
+            light_data.color = sample_track(
+                light_spec["colorKeys"], f, lambda k: tuple(float(c) for c in k["value"]), mix_vec
+            )
+            light_data.keyframe_insert(data_path="color", frame=frame)
+        if has_aim:
+            pos = Vector(
+                sample_track(light_spec["positionKeys"], f, point_vec, mix_vec)
+                if "positionKeys" in light_spec else base_pos
+            )
+            tgt = Vector(
+                sample_track(light_spec["targetKeys"], f, point_vec, mix_vec)
+                if "targetKeys" in light_spec else base_tgt
+            )
+            light_object.location = pos
+            delta = tgt - pos
+            if delta.length > 1e-8:
+                quat = delta.to_track_quat("-Z", "Y")
+                if previous_quat is not None:
+                    quat.make_compatible(previous_quat)
+                previous_quat = quat.copy()
+                light_object.rotation_quaternion = quat
+            light_object.keyframe_insert(data_path="location", frame=frame)
+            light_object.keyframe_insert(data_path="rotation_quaternion", frame=frame)
+    for owner in (light_data, light_object):
+        if owner.animation_data and owner.animation_data.action:
+            for curve in action_fcurves(owner.animation_data.action):
+                for point in curve.keyframe_points:
+                    point.interpolation = "LINEAR"
+
+
+def animate_world_entities(entities_spec, world_entities, duration_frames):
+    mix_scalar = lambda a, b, t: a + (b - a) * t
+    mix_vec = lambda a, b, t: tuple(x + (y - x) * t for x, y in zip(a, b))
+    slerp_quat = lambda a, b, t: a.slerp(b.normalized(), t)
+    for entity in entities_spec:
+        keys = entity.get("transformKeys")
+        if not keys:
+            continue
+        obj = world_entities.get(entity["id"])
+        if obj is None:
+            continue
+        obj.animation_data_clear()
+        obj.rotation_mode = "QUATERNION"
+        pos_fn = lambda k: tuple(float(k["transform"]["position"][axis]) for axis in ("x", "y", "z"))
+        rot_fn = lambda k: Euler(
+            tuple(math.radians(float(k["transform"]["rotationDegrees"][axis])) for axis in ("x", "y", "z")),
+            "XYZ",
+        ).to_quaternion()
+        scale_fn = lambda k: float(k["transform"]["scale"])
+        previous_quat = None
+        for f in range(duration_frames):
+            frame = f + 1
+            obj.location = sample_track(keys, f, pos_fn, mix_vec)
+            quat = sample_track(keys, f, rot_fn, slerp_quat)
+            if previous_quat is not None:
+                quat.make_compatible(previous_quat)
+            previous_quat = quat.copy()
+            obj.rotation_quaternion = quat
+            scale_val = sample_track(keys, f, scale_fn, mix_scalar)
+            obj.scale = (scale_val, scale_val, scale_val)
+            obj.keyframe_insert(data_path="location", frame=frame)
+            obj.keyframe_insert(data_path="rotation_quaternion", frame=frame)
+            obj.keyframe_insert(data_path="scale", frame=frame)
+        if obj.animation_data and obj.animation_data.action:
+            for curve in action_fcurves(obj.animation_data.action):
+                for point in curve.keyframe_points:
+                    point.interpolation = "LINEAR"
+
 
 def create_scene(spec):
     scene = bpy.context.scene
@@ -273,11 +362,15 @@ def create_scene(spec):
                 light_data.energy = float(light_spec["energy"]) * (1.0 + flicker_rng.uniform(-0.06, 0.06))
                 light_data.keyframe_insert(data_path="energy", frame=frame)
             set_constant_interpolation(light_data, "energy")
+        if any(field in light_spec for field in ("energyKeys", "colorKeys", "positionKeys", "targetKeys")):
+            animate_light(light_spec, light_object, light_data, int(spec["durationFrames"]))
 
     world_entities = {}
     if "world" in spec:
         world = build_world(scene, spec["world"], instantiate_asset, spec.get("worldCache"))
         world_entities = {obj["filmie_entity_id"]: obj for obj in world.all_objects if obj.get("filmie_entity_id")}
+        animate_world_entities(spec["world"].get("entities", []), world_entities, int(spec["durationFrames"]))
+        animate_materials(spec["world"].get("materials", []), int(spec["durationFrames"]))
     else:
         instantiate_asset(
             spec["environment"],
@@ -347,6 +440,7 @@ def create_scene(spec):
                 parent = parent.parent
             return depth
 
+        previous_articulated = {}
         for frame_data in track["frames"]:
             frame = int(frame_data["frame"])
             # Evaluate animated roots and parent constraints at the target
@@ -384,12 +478,18 @@ def create_scene(spec):
                         + ":"
                         + str(node_index)
                     )
+                obj.rotation_mode = "QUATERNION"
                 obj.matrix_world = (
                     root.matrix_world
                     @ Matrix.Translation(Vector(tuple(float(value) for value in position)))
                     @ Quaternion(tuple(float(value) for value in rotation)).to_matrix().to_4x4()
                 )
-                obj.rotation_mode = "QUATERNION"
+                quat = obj.rotation_quaternion.copy()
+                prev_key = (track["objectId"], str(node_index))
+                if prev_key in previous_articulated:
+                    quat.make_compatible(previous_articulated[prev_key])
+                    obj.rotation_quaternion = quat
+                previous_articulated[prev_key] = quat
                 obj.keyframe_insert(data_path="location", frame=frame)
                 obj.keyframe_insert(data_path="rotation_quaternion", frame=frame)
                 obj.keyframe_insert(data_path="scale", frame=frame)
@@ -874,34 +974,6 @@ def apply_actions(spec, entity_roots, control_objects):
                 attachment.keyframe_insert(data_path="influence", frame=end)
         else:
             raise RuntimeError("Unsupported compiled character action: " + action["type"])
-
-def motion_blend(keyframe, progress):
-    interpolation = keyframe.get("interpolation", "linear")
-    if interpolation == "linear":
-        return progress
-    if interpolation == "hold":
-        return 0.0
-    if interpolation == "ease-in":
-        return progress * progress
-    if interpolation == "ease-out":
-        return 1.0 - (1.0 - progress) ** 2
-    if interpolation == "ease-in-out":
-        return progress * progress * (3.0 - 2.0 * progress)
-    if interpolation == "cubic-bezier":
-        x1, y1, x2, y2 = keyframe.get("bezier", (0.42, 0.0, 0.58, 1.0))
-
-        def coordinate(t, first, second):
-            return 3 * (1 - t) ** 2 * t * first + 3 * (1 - t) * t ** 2 * second + t ** 3
-
-        low, high = 0.0, 1.0
-        for _ in range(24):
-            mid = (low + high) / 2
-            if coordinate(mid, x1, x2) < progress:
-                low = mid
-            else:
-                high = mid
-        return coordinate((low + high) / 2, y1, y2)
-    raise RuntimeError("Unsupported motion interpolation: " + interpolation)
 
 def apply_motion_curves(spec, control_objects, entity_roots):
     grouped = {}

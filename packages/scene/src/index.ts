@@ -84,6 +84,37 @@ export function compileScene(
     throw new TypeError(
       `Unsupported semantic animation library version "${scene.animationLibraryVersion}"; available version is "${SEMANTIC_ANIMATION_LIBRARY_VERSION}"`,
     );
+  for (const light of scene.lights) {
+    for (const keys of [
+      light.energyKeys,
+      light.colorKeys,
+      light.positionKeys,
+      light.targetKeys,
+    ]) {
+      if (keys?.some((key) => key.frame >= shot.durationFrames))
+        throw new TypeError(
+          `Light "${light.id}" has a keyframe outside shot "${shot.id}"`,
+        );
+    }
+  }
+  for (const material of scene.world?.materials ?? []) {
+    for (const keys of [
+      material.colorKeys,
+      material.opacityKeys,
+      material.emissionKeys,
+    ]) {
+      if (keys?.some((key) => key.frame >= shot.durationFrames))
+        throw new TypeError(
+          `Material "${material.id}" has a keyframe outside shot "${shot.id}"`,
+        );
+    }
+  }
+  for (const entity of scene.world?.entities ?? []) {
+    if (entity.transformKeys?.some((key) => key.frame >= shot.durationFrames))
+      throw new TypeError(
+        `World entity "${entity.id}" has a transform keyframe outside shot "${shot.id}"`,
+      );
+  }
   const entities = new Set([
     ...scene.characters.map((character) => character.id),
     ...scene.props.map((prop) => prop.id),

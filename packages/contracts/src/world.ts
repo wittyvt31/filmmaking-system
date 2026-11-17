@@ -5,6 +5,7 @@ import {
 } from './world-joints.js';
 import { AssetVersionReferenceSchema, StableIdSchema } from './identifiers.js';
 import { SceneTransformSchema } from './shared-internal.js';
+import { MotionInterpolationSchema } from './skeletal-motion.js';
 import { MaterialSchema } from './material.js';
 import {
   AssemblyDefinitionSchema,
@@ -68,11 +69,24 @@ const RoomSchema = z
   })
   .strict();
 
+const EntityTransformKeySchema = z
+  .object({
+    frame: z.number().int().nonnegative().safe(),
+    transform: SceneTransformSchema,
+    interpolation: MotionInterpolationSchema.default('linear'),
+  })
+  .strict();
+
 const EntitySchema = z
   .object({
     id: StableIdSchema,
     parentId: StableIdSchema.optional(),
     transform: SceneTransformSchema,
+    transformKeys: z
+      .array(EntityTransformKeySchema)
+      .min(1)
+      .max(1024)
+      .optional(),
     physics: RigidBodySchema.optional(),
     secondaryMotion: SecondaryMotionConfigurationSchema.optional(),
     colliders: z.array(ColliderSchema).min(1).max(64).optional(),
@@ -251,6 +265,21 @@ export const WorldSchema = z
         issue(['entities', index, 'id'], 'Duplicate world entity ID');
       entities.set(entity.id, index);
       const base = ['entities', index, 'geometry'];
+      if (entity.transformKeys && entity.physics)
+        issue(
+          ['entities', index, 'transformKeys'],
+          'Entity transformKeys cannot be combined with physics',
+        );
+      entity.transformKeys?.forEach((key, keyIndex) => {
+        if (
+          keyIndex > 0 &&
+          key.frame <= entity.transformKeys![keyIndex - 1]!.frame
+        )
+          issue(
+            ['entities', index, 'transformKeys', keyIndex, 'frame'],
+            'Entity transformKeys must be in strictly increasing frame order',
+          );
+      });
       if (
         entity.colliders &&
         new Set(entity.colliders.map((c) => c.id)).size !==
