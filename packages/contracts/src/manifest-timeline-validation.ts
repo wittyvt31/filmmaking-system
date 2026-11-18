@@ -66,6 +66,15 @@ export function validateManifestTimelinePlacements(
           'Clip end must be within timeline duration',
         );
       }
+      if (
+        (clip.fadeInFrames ?? 0) + (clip.fadeOutFrames ?? 0) >
+        shot.durationFrames
+      ) {
+        issue(
+          ['timeline', 'videoTracks', trackIndex, 'clips', clipIndex],
+          'Clip fadeInFrames + fadeOutFrames must fit within shot duration',
+        );
+      }
       clips.push({
         shotId: clip.shotId,
         startFrame: clip.startFrame,

@@ -13,6 +13,9 @@ export interface FrameInterval {
 
 export interface CompiledVideoClip extends FrameInterval {
   shotId: string;
+  fadeInFrames?: number;
+  fadeOutFrames?: number;
+  fadeColor?: string;
 }
 
 export interface CompiledAudioClip extends FrameInterval {
@@ -140,6 +143,11 @@ export function compileTimeline(input: unknown): CompiledTimeline {
             shotId: shot.id,
             startFrame: clip.startFrame,
             endFrame: clip.startFrame + shot.durationFrames,
+            ...(clip.fadeInFrames ? { fadeInFrames: clip.fadeInFrames } : {}),
+            ...(clip.fadeOutFrames
+              ? { fadeOutFrames: clip.fadeOutFrames }
+              : {}),
+            ...(clip.fadeColor ? { fadeColor: clip.fadeColor } : {}),
             order: shotOrder.get(shot.id) ?? Number.MAX_SAFE_INTEGER,
           };
         })
@@ -149,11 +157,23 @@ export function compileTimeline(input: unknown): CompiledTimeline {
             left.order - right.order ||
             compareStrings(left.shotId, right.shotId),
         );
-      const publicClips = clips.map(({ shotId, startFrame, endFrame }) => ({
-        shotId,
-        startFrame,
-        endFrame,
-      }));
+      const publicClips = clips.map(
+        ({
+          shotId,
+          startFrame,
+          endFrame,
+          fadeInFrames,
+          fadeOutFrames,
+          fadeColor,
+        }) => ({
+          shotId,
+          startFrame,
+          endFrame,
+          ...(fadeInFrames ? { fadeInFrames } : {}),
+          ...(fadeOutFrames ? { fadeOutFrames } : {}),
+          ...(fadeColor ? { fadeColor } : {}),
+        }),
+      );
       const transitions = [
         ...(transitionsByTrack.get(track.id)?.values() ?? []),
       ]

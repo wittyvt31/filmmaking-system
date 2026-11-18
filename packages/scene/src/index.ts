@@ -54,7 +54,7 @@ export { prepareCharacter } from './character.js';
 export { motionLibrary, sampleCharacterMotion } from './skeletal-motion.js';
 export { filmPlane, projectCameraPoint } from './camera-math.js';
 
-export const SCENE_COMPILER_VERSION = 'scene-compiler-v15';
+export const SCENE_COMPILER_VERSION = 'scene-compiler-v16';
 export const SEMANTIC_ANIMATION_LIBRARY_VERSION = '1.0.0';
 
 export type CompiledScene = CompiledSceneInstruction;

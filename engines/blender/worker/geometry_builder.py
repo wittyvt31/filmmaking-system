@@ -105,9 +105,31 @@ def build_mesh(definition, material):
             vertices, faces = connect_rings([[(x, y, z) for x, y in profile] for z in (0, shape["depth"])])
         elif kind == "indexed":
             vertices, faces = shape["vertices"], shape["triangles"]
+        elif kind == "text":
+            curve = bpy.data.curves.new("Filmie Text | " + definition["id"], type="FONT")
+            curve.body = shape["body"]
+            curve.size = float(shape.get("size", 0.25))
+            curve.extrude = float(shape.get("extrude", 0.0))
+            curve.align_x = shape.get("alignX", "center").upper()
+            curve.align_y = shape.get("alignY", "center").upper()
+            curve.space_character = float(shape.get("letterSpacing", 1.0))
+            curve.space_line = float(shape.get("lineSpacing", 1.0))
+            temp_obj = bpy.data.objects.new("Filmie Text Temp", curve)
+            bpy.context.scene.collection.objects.link(temp_obj)
+            bpy.context.view_layer.update()
+            depsgraph = bpy.context.evaluated_depsgraph_get()
+            evaluated_mesh = bpy.data.meshes.new_from_object(temp_obj.evaluated_get(depsgraph))
+            bpy.data.meshes.remove(mesh)
+            mesh = evaluated_mesh
+            mesh.name = "Filmie Mesh | " + definition["id"]
+            bpy.context.scene.collection.objects.unlink(temp_obj)
+            bpy.data.objects.remove(temp_obj)
+            bpy.data.curves.remove(curve)
+            vertices = None
         else:
             vertices, faces = sweep(shape)
-        mesh.from_pydata(vertices, [], faces)
+        if vertices is not None:
+            mesh.from_pydata(vertices, [], faces)
     if mesh.validate():
         raise ValueError("Invalid mesh topology in " + definition["id"])
     mesh.update()

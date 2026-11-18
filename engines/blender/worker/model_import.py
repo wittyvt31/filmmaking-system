@@ -135,12 +135,13 @@ def import_model(asset, destination, character=False):
     return root, articulation_nodes
 
 
-def instantiate_with_materials(instantiate, asset, transform, entity_id, collection, overrides, materials):
+def instantiate_with_materials(instantiate, asset, transform, entity_id, collection, overrides, materials, return_controls=False):
     if not overrides:
-        return instantiate(asset, transform, entity_id, collection)[0]
-    root = capture_character_names(lambda: instantiate(asset, transform, entity_id, collection)[0], entity_id)
-    apply_material_overrides(root, entity_id, overrides, materials)
-    return root
+        result = instantiate(asset, transform, entity_id, collection)
+    else:
+        result = capture_character_names(lambda: instantiate(asset, transform, entity_id, collection), entity_id)
+        apply_material_overrides(result[0], entity_id, overrides, materials)
+    return result if return_controls else result[0]
 
 
 def capture_character_names(load, entity_id, capture_meshes=False):

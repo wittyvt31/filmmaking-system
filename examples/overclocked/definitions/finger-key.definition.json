@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "assetId": "prop.finger-key",
+  "assetVersion": "1.0.0",
+  "kind": "articulated-assembly",
+  "materials": [
+    {
+      "id": "obsidian.matte",
+      "color": [
+        0.015,
+        0.018,
+        0.024
+      ],
+      "metallic": 0.65,
+      "roughness": 0.42
+    },
+    {
+      "id": "silhouette.skin",
+      "color": [
+        0.012,
+        0.014,
+        0.018
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45
+    },
+    {
+      "id": "key.shell",
+      "color": [
+        0.02,
+        0.14,
+        0.22
+      ],
+      "metallic": 0.15,
+      "roughness": 0.2,
+      "emission": {
+        "color": [
+          0.04,
+          0.78,
+          1.0
+        ],
+        "strength": 3.2
+      }
+    },
+    {
+      "id": "key.core",
+      "color": [
+        0.1,
+        0.6,
+        0.85
+      ],
+      "metallic": 0.05,
+      "roughness": 0.15,
+      "emission": {
+        "color": [
+          0.22,
+          0.96,
+          1.0
+        ],
+        "strength": 6.5
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "id": "plinth-mesh",
+      "materialId": "obsidian.matte",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.55,
+          0.55,
+          0.06
+        ]
+      }
+    },
+    {
+      "id": "well-mesh",
+      "materialId": "obsidian.matte",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.18,
+          0.18,
+          0.04
+        ]
+      }
+    },
+    {
+      "id": "keycap-mesh",
+      "materialId": "key.shell",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.11,
+          0.11,
+          0.042
+        ]
+      }
+    },
+    {
+      "id": "key-top-mesh",
+      "materialId": "key.core",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.085,
+          0.085,
+          0.008
+        ]
+      }
+    },
+    {
+      "id": "hand-root-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.068,
+        "height": 0.28,
+        "segments": 24
+      }
+    },
+    {
+      "id": "knuckle-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "sphere",
+        "radius": 0.032,
+        "segments": 20,
+        "rings": 12
+      }
+    },
+    {
+      "id": "knuckle-pip-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "sphere",
+        "radius": 0.025,
+        "segments": 20,
+        "rings": 12
+      }
+    },
+    {
+      "id": "knuckle-dip-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "sphere",
+        "radius": 0.021,
+        "segments": 20,
+        "rings": 12
+      }
+    },
+    {
+      "id": "prox-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.026,
+        "height": 0.13,
+        "segments": 20
+      }
+    },
+    {
+      "id": "mid-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.022,
+        "height": 0.09,
+        "segments": 20
+      }
+    },
+    {
+      "id": "dist-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.019,
+        "height": 0.065,
+        "segments": 20
+      }
+    },
+    {
+      "id": "tip-mesh",
+      "materialId": "silhouette.skin",
+      "shape": {
+        "kind": "sphere",
+        "radius": 0.02,
+        "segments": 20,
+        "rings": 12
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "base_plinth",
+      "meshId": "plinth-mesh",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -0.04
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "key_well",
+      "meshId": "well-mesh",
+      "parentId": "base_plinth",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.04
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "keycap",
+      "meshId": "keycap-mesh",
+      "parentId": "key_well",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.032
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "key_led",
+      "meshId": "key-top-mesh",
+      "parentId": "keycap",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.022
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "hand_palm",
+      "meshId": "hand-root-mesh",
+      "parentId": "base_plinth",
+      "transform": {
+        "position": {
+          "x": 0.34,
+          "y": 0,
+          "z": 0.27
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 68,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "knuckle_pivot",
+      "meshId": "knuckle-mesh",
+      "parentId": "base_plinth",
+      "transform": {
+        "position": {
+          "x": 0.22,
+          "y": 0,
+          "z": 0.21
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "finger_proximal",
+      "meshId": "prox-mesh",
+      "parentId": "knuckle_pivot",
+      "transform": {
+        "position": {
+          "x": -0.055,
+          "y": 0,
+          "z": -0.022
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 68,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "joint_pip",
+      "meshId": "knuckle-pip-mesh",
+      "parentId": "knuckle_pivot",
+      "transform": {
+        "position": {
+          "x": -0.115,
+          "y": 0,
+          "z": -0.045
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "finger_middle",
+      "meshId": "mid-mesh",
+      "parentId": "joint_pip",
+      "transform": {
+        "position": {
+          "x": -0.036,
+          "y": 0,
+          "z": -0.026
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 54,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "joint_dip",
+      "meshId": "knuckle-dip-mesh",
+      "parentId": "joint_pip",
+      "transform": {
+        "position": {
+          "x": -0.072,
+          "y": 0,
+          "z": -0.052
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "finger_distal",
+      "meshId": "dist-mesh",
+      "parentId": "joint_dip",
+      "transform": {
+        "position": {
+          "x": -0.018,
+          "y": 0,
+          "z": -0.026
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 35,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "finger_tip",
+      "meshId": "tip-mesh",
+      "parentId": "joint_dip",
+      "transform": {
+        "position": {
+          "x": -0.033,
+          "y": 0,
+          "z": -0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    }
+  ],
+  "handles": [
+    {
+      "id": "key.press",
+      "kind": "control-target",
+      "partId": "keycap",
+      "space": "local"
+    },
+    {
+      "id": "finger.press",
+      "kind": "control-target",
+      "partId": "knuckle_pivot",
+      "space": "local"
+    },
+    {
+      "id": "finger.curl",
+      "kind": "control-target",
+      "partId": "joint_pip",
+      "space": "local"
+    }
+  ],
+  "joints": [
+    {
+      "id": "joint-key-press",
+      "type": "prismatic",
+      "parentPartId": "key_well",
+      "childPartId": "keycap",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "limits": {
+        "lower": 0.0,
+        "upper": 0.028
+      },
+      "defaultValue": 0.0,
+      "controlId": "key.press"
+    },
+    {
+      "id": "joint-finger-press",
+      "type": "revolute",
+      "parentPartId": "base_plinth",
+      "childPartId": "knuckle_pivot",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.6,
+        "upper": 0.6
+      },
+      "defaultValue": 0.0,
+      "controlId": "finger.press"
+    },
+    {
+      "id": "joint-finger-curl",
+      "type": "revolute",
+      "parentPartId": "knuckle_pivot",
+      "childPartId": "joint_pip",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.6,
+        "upper": 0.6
+      },
+      "defaultValue": 0.0,
+      "controlId": "finger.curl"
+    }
+  ],
+  "capabilities": {
+    "assetClass": "prop",
+    "requirements": [
+      "articulation"
+    ],
+    "mappings": [
+      {
+        "capability": "articulation",
+        "handle": "key.press",
+        "space": "local"
+      },
+      {
+        "capability": "articulation",
+        "handle": "finger.press",
+        "space": "local"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "filmie-overclocked"
+  }
+}

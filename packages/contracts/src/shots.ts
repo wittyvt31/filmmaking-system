@@ -34,6 +34,12 @@ export const VideoTrackSchema = z
           .object({
             shotId: StableIdSchema,
             startFrame: z.number().int().nonnegative().safe(),
+            fadeInFrames: z.number().int().nonnegative().safe().optional(),
+            fadeOutFrames: z.number().int().nonnegative().safe().optional(),
+            fadeColor: z
+              .string()
+              .regex(/^#[0-9A-Fa-f]{6}$/, 'Expected a six-digit hex color')
+              .optional(),
           })
           .strict(),
       )

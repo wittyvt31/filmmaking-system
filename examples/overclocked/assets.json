@@ -1,0 +1,7427 @@
+[
+  {
+    "assetId": "prop.concentric-eye",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "assets/artifacts/f7d3bd33a7998947e6df864705e5ea56673c0f1d5d74d7959890a064b6eeef80.glb",
+    "contentHash": "f7d3bd33a7998947e6df864705e5ea56673c0f1d5d74d7959890a064b6eeef80",
+    "metadata": {
+      "proceduralDefinitionSha256": "feb8c96b2b9c965b254dad47a6dae48fbd72ae56b936e08c8cef17e9e55fef83",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "aaed39f3bbb33613dc59e7bdb8ec81cb12ed75750568d349122d314c091363f5",
+      "conversionSha256": "f7d3bd33a7998947e6df864705e5ea56673c0f1d5d74d7959890a064b6eeef80",
+      "descriptorSha256": "28e8ce6221f022adf0a3ed191e1feacb32de0006cf39f8add3d22eec51502cfb",
+      "semanticHandles": [
+        {
+          "id": "part.core_eye",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.hub",
+          "kind": "node",
+          "nodeIndex": 46,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_0",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_1",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_2",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_3",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_4",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_5",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_6",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_7",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_0",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_1",
+          "kind": "node",
+          "nodeIndex": 17,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_10",
+          "kind": "node",
+          "nodeIndex": 26,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_11",
+          "kind": "node",
+          "nodeIndex": 27,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_2",
+          "kind": "node",
+          "nodeIndex": 18,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_3",
+          "kind": "node",
+          "nodeIndex": 19,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_4",
+          "kind": "node",
+          "nodeIndex": 20,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_5",
+          "kind": "node",
+          "nodeIndex": 21,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_6",
+          "kind": "node",
+          "nodeIndex": 22,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_7",
+          "kind": "node",
+          "nodeIndex": 23,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_8",
+          "kind": "node",
+          "nodeIndex": 24,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_9",
+          "kind": "node",
+          "nodeIndex": 25,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_0",
+          "kind": "node",
+          "nodeIndex": 29,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_1",
+          "kind": "node",
+          "nodeIndex": 30,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_10",
+          "kind": "node",
+          "nodeIndex": 39,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_11",
+          "kind": "node",
+          "nodeIndex": 40,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_12",
+          "kind": "node",
+          "nodeIndex": 41,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_13",
+          "kind": "node",
+          "nodeIndex": 42,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_14",
+          "kind": "node",
+          "nodeIndex": 43,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_15",
+          "kind": "node",
+          "nodeIndex": 44,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_2",
+          "kind": "node",
+          "nodeIndex": 31,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_3",
+          "kind": "node",
+          "nodeIndex": 32,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_4",
+          "kind": "node",
+          "nodeIndex": 33,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_5",
+          "kind": "node",
+          "nodeIndex": 34,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_6",
+          "kind": "node",
+          "nodeIndex": 35,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_7",
+          "kind": "node",
+          "nodeIndex": 36,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_8",
+          "kind": "node",
+          "nodeIndex": 37,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_9",
+          "kind": "node",
+          "nodeIndex": 38,
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_black",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_0",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_1",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_2",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_3",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_inner",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_mid",
+          "kind": "node",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_outer",
+          "kind": "node",
+          "nodeIndex": 45,
+          "space": "local"
+        },
+        {
+          "id": "core.depth",
+          "kind": "control-target",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "reticle.spin",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "ring.inner.spin",
+          "kind": "control-target",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "ring.mid.spin",
+          "kind": "control-target",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "ring.outer.spin",
+          "kind": "control-target",
+          "nodeIndex": 45,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "ring.outer.spin",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "diagnosticReport": "../../renders/overclocked/reports/1b99f0948bc4cc6e635701bcea5012825c66992fe8a6ab87d2c8ed809e97eced.json"
+    },
+    "license": {
+      "name": "Filmie Overclocked asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-overclocked"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.concentric-eye",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.core_eye",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.hub",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 46
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 17
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_10",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 26
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_11",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 27
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 18
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 19
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 20
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 21
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 22
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 23
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_8",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 24
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_9",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 25
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 29
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 30
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_10",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 39
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_11",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 40
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_12",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 41
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_13",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 42
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_14",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 43
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_15",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 44
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 31
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 32
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 33
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 34
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 35
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 36
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_8",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 37
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_9",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 38
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_black",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.reticle",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.ring_inner",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.ring_mid",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 28
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.ring_outer",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 45
+          },
+          "space": "local"
+        },
+        {
+          "id": "core.depth",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "reticle.spin",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "ring.inner.spin",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "ring.mid.spin",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 28
+          },
+          "space": "local"
+        },
+        {
+          "id": "ring.outer.spin",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 45
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "ring.outer.spin",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.core_eye",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.hub",
+          "kind": "node",
+          "nodeIndex": 46,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_0",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_1",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_2",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_3",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_4",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_5",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_6",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_seg_7",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_0",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_1",
+          "kind": "node",
+          "nodeIndex": 17,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_10",
+          "kind": "node",
+          "nodeIndex": 26,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_11",
+          "kind": "node",
+          "nodeIndex": 27,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_2",
+          "kind": "node",
+          "nodeIndex": 18,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_3",
+          "kind": "node",
+          "nodeIndex": 19,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_4",
+          "kind": "node",
+          "nodeIndex": 20,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_5",
+          "kind": "node",
+          "nodeIndex": 21,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_6",
+          "kind": "node",
+          "nodeIndex": 22,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_7",
+          "kind": "node",
+          "nodeIndex": 23,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_8",
+          "kind": "node",
+          "nodeIndex": 24,
+          "space": "local"
+        },
+        {
+          "id": "part.mid_seg_9",
+          "kind": "node",
+          "nodeIndex": 25,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_0",
+          "kind": "node",
+          "nodeIndex": 29,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_1",
+          "kind": "node",
+          "nodeIndex": 30,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_10",
+          "kind": "node",
+          "nodeIndex": 39,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_11",
+          "kind": "node",
+          "nodeIndex": 40,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_12",
+          "kind": "node",
+          "nodeIndex": 41,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_13",
+          "kind": "node",
+          "nodeIndex": 42,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_14",
+          "kind": "node",
+          "nodeIndex": 43,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_15",
+          "kind": "node",
+          "nodeIndex": 44,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_2",
+          "kind": "node",
+          "nodeIndex": 31,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_3",
+          "kind": "node",
+          "nodeIndex": 32,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_4",
+          "kind": "node",
+          "nodeIndex": 33,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_5",
+          "kind": "node",
+          "nodeIndex": 34,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_6",
+          "kind": "node",
+          "nodeIndex": 35,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_7",
+          "kind": "node",
+          "nodeIndex": 36,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_8",
+          "kind": "node",
+          "nodeIndex": 37,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_seg_9",
+          "kind": "node",
+          "nodeIndex": 38,
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_black",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_0",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_1",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_2",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.reticle_vane_3",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_inner",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_mid",
+          "kind": "node",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "part.ring_outer",
+          "kind": "node",
+          "nodeIndex": 45,
+          "space": "local"
+        },
+        {
+          "id": "core.depth",
+          "kind": "control-target",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "reticle.spin",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "ring.inner.spin",
+          "kind": "control-target",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "ring.mid.spin",
+          "kind": "control-target",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "ring.outer.spin",
+          "kind": "control-target",
+          "nodeIndex": 45,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [
+            0,
+            -0.8600000000000001,
+            0
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0,
+            0
+          ]
+        },
+        "1": {
+          "position": [
+            0,
+            -0.67,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "2": {
+          "position": [
+            0.32,
+            -0.45,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "3": {
+          "position": [
+            0,
+            -0.45,
+            0.32
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "4": {
+          "position": [
+            -0.32,
+            -0.45,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "5": {
+          "position": [
+            0,
+            -0.45,
+            -0.32
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "6": {
+          "position": [
+            0,
+            -0.45,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "7": {
+          "position": [
+            0.62,
+            -0.1,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "8": {
+          "position": [
+            0.4384,
+            -0.1,
+            0.4384
+          ],
+          "rotation": [
+            0.9238795325112867,
+            0,
+            -0.3826834323650898,
+            0
+          ]
+        },
+        "9": {
+          "position": [
+            0,
+            -0.1,
+            0.62
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "10": {
+          "position": [
+            -0.4384,
+            -0.1,
+            0.4384
+          ],
+          "rotation": [
+            0.38268343236508984,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "11": {
+          "position": [
+            -0.62,
+            -0.1,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "12": {
+          "position": [
+            -0.4384,
+            -0.1,
+            -0.4384
+          ],
+          "rotation": [
+            -0.3826834323650897,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "13": {
+          "position": [
+            0,
+            -0.1,
+            -0.62
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "14": {
+          "position": [
+            0.4384,
+            -0.1,
+            -0.4384
+          ],
+          "rotation": [
+            -0.9238795325112867,
+            0,
+            -0.3826834323650899,
+            0
+          ]
+        },
+        "15": {
+          "position": [
+            0,
+            -0.1,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "16": {
+          "position": [
+            1.08,
+            0.45,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "17": {
+          "position": [
+            0.9353,
+            0.45,
+            0.54
+          ],
+          "rotation": [
+            0.9659258262890683,
+            0,
+            -0.25881904510252074,
+            0
+          ]
+        },
+        "18": {
+          "position": [
+            0.54,
+            0.45,
+            0.9353
+          ],
+          "rotation": [
+            0.8660254037844387,
+            0,
+            -0.49999999999999994,
+            0
+          ]
+        },
+        "19": {
+          "position": [
+            0,
+            0.45,
+            1.08
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "20": {
+          "position": [
+            -0.54,
+            0.45,
+            0.9353
+          ],
+          "rotation": [
+            0.5000000000000001,
+            0,
+            -0.8660254037844386,
+            0
+          ]
+        },
+        "21": {
+          "position": [
+            -0.9353,
+            0.45,
+            0.54
+          ],
+          "rotation": [
+            0.25881904510252074,
+            0,
+            -0.9659258262890683,
+            0
+          ]
+        },
+        "22": {
+          "position": [
+            -1.08,
+            0.45,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "23": {
+          "position": [
+            -0.9353,
+            0.45,
+            -0.54
+          ],
+          "rotation": [
+            -0.25881904510252085,
+            0,
+            -0.9659258262890683,
+            0
+          ]
+        },
+        "24": {
+          "position": [
+            -0.54,
+            0.45,
+            -0.9353
+          ],
+          "rotation": [
+            -0.4999999999999998,
+            0,
+            -0.8660254037844387,
+            0
+          ]
+        },
+        "25": {
+          "position": [
+            0,
+            0.45,
+            -1.08
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "26": {
+          "position": [
+            0.54,
+            0.45,
+            -0.9353
+          ],
+          "rotation": [
+            -0.8660254037844387,
+            0,
+            -0.49999999999999994,
+            0
+          ]
+        },
+        "27": {
+          "position": [
+            0.9353,
+            0.45,
+            -0.54
+          ],
+          "rotation": [
+            -0.9659258262890682,
+            0,
+            -0.258819045102521,
+            0
+          ]
+        },
+        "28": {
+          "position": [
+            0,
+            0.45,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "29": {
+          "position": [
+            1.65,
+            1.1,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "30": {
+          "position": [
+            1.5244,
+            1.1,
+            0.6314
+          ],
+          "rotation": [
+            0.9807852804032304,
+            0,
+            -0.19509032201612825,
+            0
+          ]
+        },
+        "31": {
+          "position": [
+            1.1667,
+            1.1,
+            1.1667
+          ],
+          "rotation": [
+            0.9238795325112867,
+            0,
+            -0.3826834323650898,
+            0
+          ]
+        },
+        "32": {
+          "position": [
+            0.6314,
+            1.1,
+            1.5244
+          ],
+          "rotation": [
+            0.8314696123025452,
+            0,
+            -0.5555702330196022,
+            0
+          ]
+        },
+        "33": {
+          "position": [
+            0,
+            1.1,
+            1.65
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "34": {
+          "position": [
+            -0.6314,
+            1.1,
+            1.5244
+          ],
+          "rotation": [
+            0.5555702330196023,
+            0,
+            -0.8314696123025452,
+            0
+          ]
+        },
+        "35": {
+          "position": [
+            -1.1667,
+            1.1,
+            1.1667
+          ],
+          "rotation": [
+            0.38268343236508984,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "36": {
+          "position": [
+            -1.5244,
+            1.1,
+            0.6314
+          ],
+          "rotation": [
+            0.19509032201612833,
+            0,
+            -0.9807852804032304,
+            0
+          ]
+        },
+        "37": {
+          "position": [
+            -1.65,
+            1.1,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "38": {
+          "position": [
+            -1.5244,
+            1.1,
+            -0.6314
+          ],
+          "rotation": [
+            -0.19509032201612797,
+            0,
+            -0.9807852804032305,
+            0
+          ]
+        },
+        "39": {
+          "position": [
+            -1.1667,
+            1.1,
+            -1.1667
+          ],
+          "rotation": [
+            -0.3826834323650897,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "40": {
+          "position": [
+            -0.6314,
+            1.1,
+            -1.5244
+          ],
+          "rotation": [
+            -0.5555702330196023,
+            0,
+            -0.8314696123025451,
+            0
+          ]
+        },
+        "41": {
+          "position": [
+            0,
+            1.1,
+            -1.65
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "42": {
+          "position": [
+            0.6314,
+            1.1,
+            -1.5244
+          ],
+          "rotation": [
+            -0.8314696123025453,
+            0,
+            -0.5555702330196022,
+            0
+          ]
+        },
+        "43": {
+          "position": [
+            1.1667,
+            1.1,
+            -1.1667
+          ],
+          "rotation": [
+            -0.9238795325112867,
+            0,
+            -0.3826834323650899,
+            0
+          ]
+        },
+        "44": {
+          "position": [
+            1.5244,
+            1.1,
+            -0.6314
+          ],
+          "rotation": [
+            -0.9807852804032304,
+            0,
+            -0.19509032201612816,
+            0
+          ]
+        },
+        "45": {
+          "position": [
+            0,
+            1.1,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "46": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "j-depth",
+            "type": "prismatic",
+            "parent": "part.reticle",
+            "child": "part.core_eye",
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.6,
+              "upper": 0.6
+            },
+            "defaultValue": 0,
+            "control": "core.depth"
+          },
+          {
+            "id": "j-inner",
+            "type": "continuous",
+            "parent": "part.hub",
+            "child": "part.ring_inner",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "ring.inner.spin"
+          },
+          {
+            "id": "j-mid",
+            "type": "continuous",
+            "parent": "part.hub",
+            "child": "part.ring_mid",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "ring.mid.spin"
+          },
+          {
+            "id": "j-outer",
+            "type": "continuous",
+            "parent": "part.hub",
+            "child": "part.ring_outer",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "ring.outer.spin"
+          },
+          {
+            "id": "j-reticle",
+            "type": "continuous",
+            "parent": "part.hub",
+            "child": "part.reticle",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "reticle.spin"
+          }
+        ],
+        "controls": [
+          {
+            "id": "core.depth",
+            "handle": "core.depth",
+            "channel": "position",
+            "joints": [
+              "j-depth"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "ring.inner.spin",
+            "handle": "ring.inner.spin",
+            "channel": "rotation",
+            "joints": [
+              "j-inner"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "ring.mid.spin",
+            "handle": "ring.mid.spin",
+            "channel": "rotation",
+            "joints": [
+              "j-mid"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "ring.outer.spin",
+            "handle": "ring.outer.spin",
+            "channel": "rotation",
+            "joints": [
+              "j-outer"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "reticle.spin",
+            "handle": "reticle.spin",
+            "channel": "rotation",
+            "joints": [
+              "j-reticle"
+            ],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "eye.cyan",
+          "name": "eye.cyan"
+        },
+        {
+          "id": "eye.obsidian",
+          "name": "eye.obsidian"
+        },
+        {
+          "id": "eye.void",
+          "name": "eye.void"
+        },
+        {
+          "id": "eye.white_cyan",
+          "name": "eye.white_cyan"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-overclocked",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "prop.finger-key",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "assets/artifacts/5e0ecc4669b3f1a9e440239ecfafd8e89d727cfd560baed6f3c8944905ca5cf4.glb",
+    "contentHash": "5e0ecc4669b3f1a9e440239ecfafd8e89d727cfd560baed6f3c8944905ca5cf4",
+    "metadata": {
+      "proceduralDefinitionSha256": "46f05b93b3685dbcaff379e39a31d6f27da2715a5c92bebeff2c364b2d836a50",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "5e0ecc4669b3f1a9e440239ecfafd8e89d727cfd560baed6f3c8944905ca5cf4",
+      "conversionSha256": "5e0ecc4669b3f1a9e440239ecfafd8e89d727cfd560baed6f3c8944905ca5cf4",
+      "descriptorSha256": "7cd5b18f75aa7c2d6852f36e0939f6450f560342039127f7ca3aa103f2974337",
+      "semanticHandles": [
+        {
+          "id": "part.base_plinth",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_distal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_middle",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_proximal",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_tip",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.hand_palm",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.joint_dip",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.joint_pip",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.key_led",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.key_well",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keycap",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.knuckle_pivot",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "finger.curl",
+          "kind": "control-target",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "finger.press",
+          "kind": "control-target",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "key.press",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "key.press",
+            "required": true,
+            "space": "local"
+          },
+          {
+            "capability": "articulation",
+            "handle": "finger.press",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "diagnosticReport": "../../renders/overclocked/reports/ac90539f8bd2056b6b4b2df7242cb474dcf8186f283751ab2af55c8bf20849a3.json"
+    },
+    "license": {
+      "name": "Filmie Overclocked asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-overclocked"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.finger-key",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.base_plinth",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.finger_distal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.finger_middle",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.finger_proximal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.finger_tip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.hand_palm",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.joint_dip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.joint_pip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.key_led",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.key_well",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keycap",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.knuckle_pivot",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "finger.curl",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "finger.press",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "key.press",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "key.press",
+            "required": true,
+            "space": "local"
+          },
+          {
+            "capability": "articulation",
+            "handle": "finger.press",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.base_plinth",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_distal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_middle",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_proximal",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.finger_tip",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.hand_palm",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.joint_dip",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.joint_pip",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.key_led",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.key_well",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keycap",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.knuckle_pivot",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "finger.curl",
+          "kind": "control-target",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "finger.press",
+          "kind": "control-target",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "key.press",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [
+            0.34,
+            0,
+            0.23
+          ],
+          "rotation": [
+            0.8290375725550416,
+            0,
+            0.5591929034707469,
+            0
+          ]
+        },
+        "1": {
+          "position": [
+            0,
+            0,
+            0.054
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "2": {
+          "position": [
+            0,
+            0,
+            0.032
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "3": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "position": [
+            0.165,
+            0,
+            0.148
+          ],
+          "rotation": [
+            0.8290375725550416,
+            0,
+            0.5591929034707469,
+            0
+          ]
+        },
+        "5": {
+          "position": [
+            0.069,
+            0,
+            0.09899999999999999
+          ],
+          "rotation": [
+            0.8910065241883679,
+            0,
+            0.45399049973954675,
+            0
+          ]
+        },
+        "6": {
+          "position": [
+            0.015000000000000003,
+            0,
+            0.046999999999999986
+          ],
+          "rotation": [
+            0.9537169507482269,
+            0,
+            0.3007057995042731,
+            0
+          ]
+        },
+        "7": {
+          "position": [
+            0,
+            0,
+            0.02499999999999998
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "8": {
+          "position": [
+            0.033,
+            0,
+            0.07299999999999998
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "9": {
+          "position": [
+            0.105,
+            0,
+            0.12499999999999999
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "position": [
+            0.22,
+            0,
+            0.16999999999999998
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "11": {
+          "position": [
+            0,
+            0,
+            -0.04
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "joint-finger-curl",
+            "type": "revolute",
+            "parent": "part.knuckle_pivot",
+            "child": "part.joint_pip",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.6,
+              "upper": 0.6
+            },
+            "defaultValue": 0,
+            "control": "finger.curl"
+          },
+          {
+            "id": "joint-finger-press",
+            "type": "revolute",
+            "parent": "part.base_plinth",
+            "child": "part.knuckle_pivot",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.6,
+              "upper": 0.6
+            },
+            "defaultValue": 0,
+            "control": "finger.press"
+          },
+          {
+            "id": "joint-key-press",
+            "type": "prismatic",
+            "parent": "part.key_well",
+            "child": "part.keycap",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": 0,
+              "upper": 0.028
+            },
+            "defaultValue": 0,
+            "control": "key.press"
+          }
+        ],
+        "controls": [
+          {
+            "id": "finger.curl",
+            "handle": "finger.curl",
+            "channel": "rotation",
+            "joints": [
+              "joint-finger-curl"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "finger.press",
+            "handle": "finger.press",
+            "channel": "rotation",
+            "joints": [
+              "joint-finger-press"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "key.press",
+            "handle": "key.press",
+            "channel": "position",
+            "joints": [
+              "joint-key-press"
+            ],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "key.core",
+          "name": "key.core"
+        },
+        {
+          "id": "key.shell",
+          "name": "key.shell"
+        },
+        {
+          "id": "obsidian.matte",
+          "name": "obsidian.matte"
+        },
+        {
+          "id": "silhouette.skin",
+          "name": "silhouette.skin"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-overclocked",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "prop.macro-eye",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "assets/artifacts/6bb97566e544fb849647ae83d80ca7513a432ec31c4e00864d968dc0411bf4a7.glb",
+    "contentHash": "6bb97566e544fb849647ae83d80ca7513a432ec31c4e00864d968dc0411bf4a7",
+    "metadata": {
+      "proceduralDefinitionSha256": "8f93bb34508a1b9726b9ed3cfb0d0ad7f8843ffbeee86095e1e760c3d86a6122",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "4eaf22e5c31e27893094a78c5f2f18b3320d8b0be3fb6f26e8d108c2e94a9032",
+      "conversionSha256": "6bb97566e544fb849647ae83d80ca7513a432ec31c4e00864d968dc0411bf4a7",
+      "descriptorSha256": "62afe669c42b887ddeb15e3dd6f229ff3970915cb2c3e84ede4fbccb7e1dd50d",
+      "semanticHandles": [
+        {
+          "id": "part.aperture_blade_0",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_1",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_2",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_3",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_4",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_5",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_6",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_7",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_0",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_1",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_2",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_3",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_4",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_5",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_6",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_7",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "part.eyeball_sclera",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.iris_backing",
+          "kind": "node",
+          "nodeIndex": 17,
+          "space": "local"
+        },
+        {
+          "id": "part.lid_lower_arch",
+          "kind": "node",
+          "nodeIndex": 18,
+          "space": "local"
+        },
+        {
+          "id": "part.lid_upper_arch",
+          "kind": "node",
+          "nodeIndex": 19,
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_void",
+          "kind": "node",
+          "nodeIndex": 20,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_0",
+          "kind": "node",
+          "nodeIndex": 21,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_1",
+          "kind": "node",
+          "nodeIndex": 22,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_10",
+          "kind": "node",
+          "nodeIndex": 31,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_11",
+          "kind": "node",
+          "nodeIndex": 32,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_12",
+          "kind": "node",
+          "nodeIndex": 33,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_13",
+          "kind": "node",
+          "nodeIndex": 34,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_14",
+          "kind": "node",
+          "nodeIndex": 35,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_15",
+          "kind": "node",
+          "nodeIndex": 36,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_16",
+          "kind": "node",
+          "nodeIndex": 37,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_17",
+          "kind": "node",
+          "nodeIndex": 38,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_18",
+          "kind": "node",
+          "nodeIndex": 39,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_19",
+          "kind": "node",
+          "nodeIndex": 40,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_2",
+          "kind": "node",
+          "nodeIndex": 23,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_3",
+          "kind": "node",
+          "nodeIndex": 24,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_4",
+          "kind": "node",
+          "nodeIndex": 25,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_5",
+          "kind": "node",
+          "nodeIndex": 26,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_6",
+          "kind": "node",
+          "nodeIndex": 27,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_7",
+          "kind": "node",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_8",
+          "kind": "node",
+          "nodeIndex": 29,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_9",
+          "kind": "node",
+          "nodeIndex": 30,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_0",
+          "kind": "node",
+          "nodeIndex": 41,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_1",
+          "kind": "node",
+          "nodeIndex": 42,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_10",
+          "kind": "node",
+          "nodeIndex": 51,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_11",
+          "kind": "node",
+          "nodeIndex": 52,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_12",
+          "kind": "node",
+          "nodeIndex": 53,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_13",
+          "kind": "node",
+          "nodeIndex": 54,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_2",
+          "kind": "node",
+          "nodeIndex": 43,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_3",
+          "kind": "node",
+          "nodeIndex": 44,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_4",
+          "kind": "node",
+          "nodeIndex": 45,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_5",
+          "kind": "node",
+          "nodeIndex": 46,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_6",
+          "kind": "node",
+          "nodeIndex": 47,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_7",
+          "kind": "node",
+          "nodeIndex": 48,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_8",
+          "kind": "node",
+          "nodeIndex": 49,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_9",
+          "kind": "node",
+          "nodeIndex": 50,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_0",
+          "kind": "node",
+          "nodeIndex": 55,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_1",
+          "kind": "node",
+          "nodeIndex": 56,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_2",
+          "kind": "node",
+          "nodeIndex": 57,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_3",
+          "kind": "node",
+          "nodeIndex": 58,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_4",
+          "kind": "node",
+          "nodeIndex": 59,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_5",
+          "kind": "node",
+          "nodeIndex": 60,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_6",
+          "kind": "node",
+          "nodeIndex": 61,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_7",
+          "kind": "node",
+          "nodeIndex": 62,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_8",
+          "kind": "node",
+          "nodeIndex": 63,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_9",
+          "kind": "node",
+          "nodeIndex": 64,
+          "space": "local"
+        },
+        {
+          "id": "part.socket_root",
+          "kind": "node",
+          "nodeIndex": 65,
+          "space": "local"
+        },
+        {
+          "id": "aperture.0",
+          "kind": "control-target",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "aperture.1",
+          "kind": "control-target",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "aperture.2",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "aperture.3",
+          "kind": "control-target",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "aperture.4",
+          "kind": "control-target",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "aperture.5",
+          "kind": "control-target",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "aperture.6",
+          "kind": "control-target",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "aperture.7",
+          "kind": "control-target",
+          "nodeIndex": 15,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "aperture.0",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "diagnosticReport": "../../renders/overclocked/reports/e65b8edda7613b14e777948816809168cb0290df3f3bc2c3e7d97d61a70497a7.json"
+    },
+    "license": {
+      "name": "Filmie Overclocked asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-overclocked"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.macro-eye",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.aperture_blade_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.eyeball_sclera",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.iris_backing",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 17
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.lid_lower_arch",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 18
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.lid_upper_arch",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 19
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_void",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 20
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 21
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 22
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_10",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 31
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_11",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 32
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_12",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 33
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_13",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 34
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_14",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 35
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_15",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 36
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_16",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 37
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_17",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 38
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_18",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 39
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_19",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 40
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 23
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 24
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 25
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 26
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 27
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 28
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_8",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 29
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_9",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 30
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 41
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 42
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_10",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 51
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_11",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 52
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_12",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 53
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_13",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 54
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 43
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 44
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 45
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 46
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 47
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 48
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_8",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 49
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_9",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 50
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_0",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 55
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_1",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 56
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_2",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 57
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_3",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 58
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_4",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 59
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_5",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 60
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_6",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 61
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_7",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 62
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_8",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 63
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_9",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 64
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.socket_root",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 65
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.0",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.1",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.2",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.3",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.4",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.5",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.6",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "aperture.7",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "aperture.0",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.aperture_blade_0",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_1",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_2",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_3",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_4",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_5",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_6",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_blade_7",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_0",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_1",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_2",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_3",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_4",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_5",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_6",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.aperture_pivot_7",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "part.eyeball_sclera",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.iris_backing",
+          "kind": "node",
+          "nodeIndex": 17,
+          "space": "local"
+        },
+        {
+          "id": "part.lid_lower_arch",
+          "kind": "node",
+          "nodeIndex": 18,
+          "space": "local"
+        },
+        {
+          "id": "part.lid_upper_arch",
+          "kind": "node",
+          "nodeIndex": 19,
+          "space": "local"
+        },
+        {
+          "id": "part.pupil_void",
+          "kind": "node",
+          "nodeIndex": 20,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_0",
+          "kind": "node",
+          "nodeIndex": 21,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_1",
+          "kind": "node",
+          "nodeIndex": 22,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_10",
+          "kind": "node",
+          "nodeIndex": 31,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_11",
+          "kind": "node",
+          "nodeIndex": 32,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_12",
+          "kind": "node",
+          "nodeIndex": 33,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_13",
+          "kind": "node",
+          "nodeIndex": 34,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_14",
+          "kind": "node",
+          "nodeIndex": 35,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_15",
+          "kind": "node",
+          "nodeIndex": 36,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_16",
+          "kind": "node",
+          "nodeIndex": 37,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_17",
+          "kind": "node",
+          "nodeIndex": 38,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_18",
+          "kind": "node",
+          "nodeIndex": 39,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_19",
+          "kind": "node",
+          "nodeIndex": 40,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_2",
+          "kind": "node",
+          "nodeIndex": 23,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_3",
+          "kind": "node",
+          "nodeIndex": 24,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_4",
+          "kind": "node",
+          "nodeIndex": 25,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_5",
+          "kind": "node",
+          "nodeIndex": 26,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_6",
+          "kind": "node",
+          "nodeIndex": 27,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_7",
+          "kind": "node",
+          "nodeIndex": 28,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_8",
+          "kind": "node",
+          "nodeIndex": 29,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_0_9",
+          "kind": "node",
+          "nodeIndex": 30,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_0",
+          "kind": "node",
+          "nodeIndex": 41,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_1",
+          "kind": "node",
+          "nodeIndex": 42,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_10",
+          "kind": "node",
+          "nodeIndex": 51,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_11",
+          "kind": "node",
+          "nodeIndex": 52,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_12",
+          "kind": "node",
+          "nodeIndex": 53,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_13",
+          "kind": "node",
+          "nodeIndex": 54,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_2",
+          "kind": "node",
+          "nodeIndex": 43,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_3",
+          "kind": "node",
+          "nodeIndex": 44,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_4",
+          "kind": "node",
+          "nodeIndex": 45,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_5",
+          "kind": "node",
+          "nodeIndex": 46,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_6",
+          "kind": "node",
+          "nodeIndex": 47,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_7",
+          "kind": "node",
+          "nodeIndex": 48,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_8",
+          "kind": "node",
+          "nodeIndex": 49,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_1_9",
+          "kind": "node",
+          "nodeIndex": 50,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_0",
+          "kind": "node",
+          "nodeIndex": 55,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_1",
+          "kind": "node",
+          "nodeIndex": 56,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_2",
+          "kind": "node",
+          "nodeIndex": 57,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_3",
+          "kind": "node",
+          "nodeIndex": 58,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_4",
+          "kind": "node",
+          "nodeIndex": 59,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_5",
+          "kind": "node",
+          "nodeIndex": 60,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_6",
+          "kind": "node",
+          "nodeIndex": 61,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_7",
+          "kind": "node",
+          "nodeIndex": 62,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_8",
+          "kind": "node",
+          "nodeIndex": 63,
+          "space": "local"
+        },
+        {
+          "id": "part.refl_2_9",
+          "kind": "node",
+          "nodeIndex": 64,
+          "space": "local"
+        },
+        {
+          "id": "part.socket_root",
+          "kind": "node",
+          "nodeIndex": 65,
+          "space": "local"
+        },
+        {
+          "id": "aperture.0",
+          "kind": "control-target",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "aperture.1",
+          "kind": "control-target",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "aperture.2",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "aperture.3",
+          "kind": "control-target",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "aperture.4",
+          "kind": "control-target",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "aperture.5",
+          "kind": "control-target",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "aperture.6",
+          "kind": "control-target",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "aperture.7",
+          "kind": "control-target",
+          "nodeIndex": 15,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [
+            0.11000000000000001,
+            -0.468,
+            0.048
+          ],
+          "rotation": [
+            0.9702957262759965,
+            0,
+            -0.24192189559966773,
+            0
+          ]
+        },
+        "1": {
+          "position": [
+            0.135,
+            -0.468,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "2": {
+          "position": [
+            0.04388120497338203,
+            -0.4694,
+            0.11176345596729059
+          ],
+          "rotation": [
+            0.8038568606172174,
+            0,
+            -0.5948227867513413,
+            0
+          ]
+        },
+        "3": {
+          "position": [
+            0.0955,
+            -0.4694,
+            0.0955
+          ],
+          "rotation": [
+            0.9238795325112867,
+            0,
+            -0.3826834323650898,
+            0
+          ]
+        },
+        "4": {
+          "position": [
+            -0.048000000000000015,
+            -0.4708,
+            0.11000000000000001
+          ],
+          "rotation": [
+            0.5150380749100543,
+            0,
+            -0.8571673007021122,
+            0
+          ]
+        },
+        "5": {
+          "position": [
+            0,
+            -0.4708,
+            0.135
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "6": {
+          "position": [
+            -0.11176345596729059,
+            -0.4722,
+            0.04388120497338202
+          ],
+          "rotation": [
+            0.14780941112961068,
+            0,
+            -0.9890158633619168,
+            0
+          ]
+        },
+        "7": {
+          "position": [
+            -0.0955,
+            -0.4722,
+            0.0955
+          ],
+          "rotation": [
+            0.38268343236508984,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "8": {
+          "position": [
+            -0.11000000000000001,
+            -0.4736,
+            -0.048
+          ],
+          "rotation": [
+            -0.24192189559966767,
+            0,
+            -0.9702957262759965,
+            0
+          ]
+        },
+        "9": {
+          "position": [
+            -0.135,
+            -0.4736,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "10": {
+          "position": [
+            -0.043881204973382035,
+            -0.475,
+            -0.11176345596729059
+          ],
+          "rotation": [
+            -0.5948227867513413,
+            0,
+            -0.8038568606172174,
+            0
+          ]
+        },
+        "11": {
+          "position": [
+            -0.0955,
+            -0.475,
+            -0.0955
+          ],
+          "rotation": [
+            -0.3826834323650897,
+            0,
+            -0.9238795325112867,
+            0
+          ]
+        },
+        "12": {
+          "position": [
+            0.048,
+            -0.4764,
+            -0.11000000000000001
+          ],
+          "rotation": [
+            -0.8571673007021122,
+            0,
+            -0.5150380749100543,
+            0
+          ]
+        },
+        "13": {
+          "position": [
+            0,
+            -0.4764,
+            -0.135
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "14": {
+          "position": [
+            0.1117634559672906,
+            -0.4778,
+            -0.043881204973382035
+          ],
+          "rotation": [
+            -0.9890158633619169,
+            0,
+            -0.14780941112961074,
+            0
+          ]
+        },
+        "15": {
+          "position": [
+            0.0955,
+            -0.4778,
+            -0.0955
+          ],
+          "rotation": [
+            -0.9238795325112867,
+            0,
+            -0.3826834323650899,
+            0
+          ]
+        },
+        "16": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "17": {
+          "position": [
+            0,
+            -0.455,
+            0
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0,
+            0
+          ]
+        },
+        "18": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "19": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "20": {
+          "position": [
+            0,
+            -0.486,
+            0
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0,
+            0
+          ]
+        },
+        "21": {
+          "position": [
+            0.185,
+            -0.494,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "22": {
+          "position": [
+            0.1759,
+            -0.494,
+            0.0572
+          ],
+          "rotation": [
+            0.9876883405951378,
+            0,
+            -0.15643446504023087,
+            0
+          ]
+        },
+        "23": {
+          "position": [
+            0.1497,
+            -0.494,
+            0.1087
+          ],
+          "rotation": [
+            0.9510565162951535,
+            0,
+            -0.3090169943749474,
+            0
+          ]
+        },
+        "24": {
+          "position": [
+            0.1087,
+            -0.494,
+            0.1497
+          ],
+          "rotation": [
+            0.8910065241883679,
+            0,
+            -0.45399049973954675,
+            0
+          ]
+        },
+        "25": {
+          "position": [
+            0.0572,
+            -0.494,
+            0.1759
+          ],
+          "rotation": [
+            0.8090169943749475,
+            0,
+            -0.5877852522924731,
+            0
+          ]
+        },
+        "26": {
+          "position": [
+            0,
+            -0.494,
+            0.185
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865475,
+            0
+          ]
+        },
+        "27": {
+          "position": [
+            -0.0572,
+            -0.494,
+            0.1759
+          ],
+          "rotation": [
+            0.5877852522924731,
+            0,
+            -0.8090169943749475,
+            0
+          ]
+        },
+        "28": {
+          "position": [
+            -0.1087,
+            -0.494,
+            0.1497
+          ],
+          "rotation": [
+            0.45399049973954686,
+            0,
+            -0.8910065241883678,
+            0
+          ]
+        },
+        "29": {
+          "position": [
+            -0.1497,
+            -0.494,
+            0.1087
+          ],
+          "rotation": [
+            0.30901699437494745,
+            0,
+            -0.9510565162951535,
+            0
+          ]
+        },
+        "30": {
+          "position": [
+            -0.1759,
+            -0.494,
+            0.0572
+          ],
+          "rotation": [
+            0.15643446504023092,
+            0,
+            -0.9876883405951378,
+            0
+          ]
+        },
+        "31": {
+          "position": [
+            -0.185,
+            -0.494,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "32": {
+          "position": [
+            -0.1759,
+            -0.494,
+            -0.0572
+          ],
+          "rotation": [
+            -0.15643446504023104,
+            0,
+            -0.9876883405951377,
+            0
+          ]
+        },
+        "33": {
+          "position": [
+            -0.1497,
+            -0.494,
+            -0.1087
+          ],
+          "rotation": [
+            -0.30901699437494734,
+            0,
+            -0.9510565162951536,
+            0
+          ]
+        },
+        "34": {
+          "position": [
+            -0.1087,
+            -0.494,
+            -0.1497
+          ],
+          "rotation": [
+            -0.45399049973954675,
+            0,
+            -0.8910065241883679,
+            0
+          ]
+        },
+        "35": {
+          "position": [
+            -0.0572,
+            -0.494,
+            -0.1759
+          ],
+          "rotation": [
+            -0.587785252292473,
+            0,
+            -0.8090169943749475,
+            0
+          ]
+        },
+        "36": {
+          "position": [
+            0,
+            -0.494,
+            -0.185
+          ],
+          "rotation": [
+            -0.7071067811865475,
+            0,
+            -0.7071067811865476,
+            0
+          ]
+        },
+        "37": {
+          "position": [
+            0.0572,
+            -0.494,
+            -0.1759
+          ],
+          "rotation": [
+            -0.8090169943749473,
+            0,
+            -0.5877852522924732,
+            0
+          ]
+        },
+        "38": {
+          "position": [
+            0.1087,
+            -0.494,
+            -0.1497
+          ],
+          "rotation": [
+            -0.8910065241883678,
+            0,
+            -0.45399049973954686,
+            0
+          ]
+        },
+        "39": {
+          "position": [
+            0.1497,
+            -0.494,
+            -0.1087
+          ],
+          "rotation": [
+            -0.9510565162951535,
+            0,
+            -0.3090169943749475,
+            0
+          ]
+        },
+        "40": {
+          "position": [
+            0.1759,
+            -0.494,
+            -0.0572
+          ],
+          "rotation": [
+            -0.9876883405951377,
+            0,
+            -0.15643446504023098,
+            0
+          ]
+        },
+        "41": {
+          "position": [
+            0.132,
+            -0.496,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "42": {
+          "position": [
+            0.1189,
+            -0.496,
+            0.0573
+          ],
+          "rotation": [
+            0.9749284669963578,
+            0,
+            -0.222518503141046,
+            0
+          ]
+        },
+        "43": {
+          "position": [
+            0.0823,
+            -0.496,
+            0.1032
+          ],
+          "rotation": [
+            0.9009672451747283,
+            0,
+            -0.43388710873020997,
+            0
+          ]
+        },
+        "44": {
+          "position": [
+            0.0294,
+            -0.496,
+            0.1287
+          ],
+          "rotation": [
+            0.781830705185287,
+            0,
+            -0.6234907765392179,
+            0
+          ]
+        },
+        "45": {
+          "position": [
+            -0.0294,
+            -0.496,
+            0.1287
+          ],
+          "rotation": [
+            0.623490776539218,
+            0,
+            -0.7818307051852869,
+            0
+          ]
+        },
+        "46": {
+          "position": [
+            -0.0823,
+            -0.496,
+            0.1032
+          ],
+          "rotation": [
+            0.43388710873020997,
+            0,
+            -0.9009672451747283,
+            0
+          ]
+        },
+        "47": {
+          "position": [
+            -0.1189,
+            -0.496,
+            0.0573
+          ],
+          "rotation": [
+            0.2225185031410462,
+            0,
+            -0.9749284669963577,
+            0
+          ]
+        },
+        "48": {
+          "position": [
+            -0.132,
+            -0.496,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "49": {
+          "position": [
+            -0.1189,
+            -0.496,
+            -0.0573
+          ],
+          "rotation": [
+            -0.22251850314104588,
+            0,
+            -0.9749284669963578,
+            0
+          ]
+        },
+        "50": {
+          "position": [
+            -0.0823,
+            -0.496,
+            -0.1032
+          ],
+          "rotation": [
+            -0.4338871087302101,
+            0,
+            -0.9009672451747283,
+            0
+          ]
+        },
+        "51": {
+          "position": [
+            -0.0294,
+            -0.496,
+            -0.1287
+          ],
+          "rotation": [
+            -0.6234907765392175,
+            0,
+            -0.7818307051852873,
+            0
+          ]
+        },
+        "52": {
+          "position": [
+            0.0294,
+            -0.496,
+            -0.1287
+          ],
+          "rotation": [
+            -0.7818307051852869,
+            0,
+            -0.6234907765392179,
+            0
+          ]
+        },
+        "53": {
+          "position": [
+            0.0823,
+            -0.496,
+            -0.1032
+          ],
+          "rotation": [
+            -0.9009672451747284,
+            0,
+            -0.43388710873020986,
+            0
+          ]
+        },
+        "54": {
+          "position": [
+            0.1189,
+            -0.496,
+            -0.0573
+          ],
+          "rotation": [
+            -0.9749284669963578,
+            0,
+            -0.22251850314104585,
+            0
+          ]
+        },
+        "55": {
+          "position": [
+            0.082,
+            -0.498,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "56": {
+          "position": [
+            0.0663,
+            -0.498,
+            0.0482
+          ],
+          "rotation": [
+            0.9510565162951535,
+            0,
+            -0.3090169943749474,
+            0
+          ]
+        },
+        "57": {
+          "position": [
+            0.0253,
+            -0.498,
+            0.078
+          ],
+          "rotation": [
+            0.8090169943749475,
+            0,
+            -0.5877852522924731,
+            0
+          ]
+        },
+        "58": {
+          "position": [
+            -0.0253,
+            -0.498,
+            0.078
+          ],
+          "rotation": [
+            0.5877852522924731,
+            0,
+            -0.8090169943749475,
+            0
+          ]
+        },
+        "59": {
+          "position": [
+            -0.0663,
+            -0.498,
+            0.0482
+          ],
+          "rotation": [
+            0.30901699437494745,
+            0,
+            -0.9510565162951535,
+            0
+          ]
+        },
+        "60": {
+          "position": [
+            -0.082,
+            -0.498,
+            0
+          ],
+          "rotation": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0
+          ]
+        },
+        "61": {
+          "position": [
+            -0.0663,
+            -0.498,
+            -0.0482
+          ],
+          "rotation": [
+            -0.30901699437494734,
+            0,
+            -0.9510565162951536,
+            0
+          ]
+        },
+        "62": {
+          "position": [
+            -0.0253,
+            -0.498,
+            -0.078
+          ],
+          "rotation": [
+            -0.587785252292473,
+            0,
+            -0.8090169943749475,
+            0
+          ]
+        },
+        "63": {
+          "position": [
+            0.0253,
+            -0.498,
+            -0.078
+          ],
+          "rotation": [
+            -0.8090169943749473,
+            0,
+            -0.5877852522924732,
+            0
+          ]
+        },
+        "64": {
+          "position": [
+            0.0663,
+            -0.498,
+            -0.0482
+          ],
+          "rotation": [
+            -0.9510565162951535,
+            0,
+            -0.3090169943749475,
+            0
+          ]
+        },
+        "65": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "joint-aperture-0",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_0",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.0"
+          },
+          {
+            "id": "joint-aperture-1",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_1",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.1"
+          },
+          {
+            "id": "joint-aperture-2",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_2",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.2"
+          },
+          {
+            "id": "joint-aperture-3",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_3",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.3"
+          },
+          {
+            "id": "joint-aperture-4",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_4",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.4"
+          },
+          {
+            "id": "joint-aperture-5",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_5",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.5"
+          },
+          {
+            "id": "joint-aperture-6",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_6",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.6"
+          },
+          {
+            "id": "joint-aperture-7",
+            "type": "revolute",
+            "parent": "part.socket_root",
+            "child": "part.aperture_pivot_7",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.9,
+              "upper": 0.9
+            },
+            "defaultValue": 0,
+            "control": "aperture.7"
+          }
+        ],
+        "controls": [
+          {
+            "id": "aperture.0",
+            "handle": "aperture.0",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-0"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.1",
+            "handle": "aperture.1",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-1"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.2",
+            "handle": "aperture.2",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-2"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.3",
+            "handle": "aperture.3",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-3"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.4",
+            "handle": "aperture.4",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-4"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.5",
+            "handle": "aperture.5",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-5"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.6",
+            "handle": "aperture.6",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-6"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "aperture.7",
+            "handle": "aperture.7",
+            "channel": "rotation",
+            "joints": [
+              "joint-aperture-7"
+            ],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "blade.obsidian",
+          "name": "blade.obsidian"
+        },
+        {
+          "id": "iris.cyan",
+          "name": "iris.cyan"
+        },
+        {
+          "id": "lid.silhouette",
+          "name": "lid.silhouette"
+        },
+        {
+          "id": "pupil.black",
+          "name": "pupil.black"
+        },
+        {
+          "id": "reflect.cyan",
+          "name": "reflect.cyan"
+        },
+        {
+          "id": "sclera.obsidian",
+          "name": "sclera.obsidian"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-overclocked",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "character.facial-performer",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "../facial-performance/performer.glb",
+    "contentHash": "c083ac511cbaa6d5747885cb7bd8013a9389402de81c01c49be8b0d55585d23f",
+    "metadata": {
+      "rigProfile": "FilmieHumanoid",
+      "rigVersion": 1
+    },
+    "license": {
+      "name": "Filmie reference asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Filmie procedural reference with authored jaw, eyes, and expression morphs"
+    }
+  },
+  {
+    "assetId": "prop.cyber-console",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "../world-blackout/assets/artifacts/b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c.glb",
+    "contentHash": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+    "metadata": {
+      "proceduralDefinitionSha256": "a02853b39b4696ddf4a588074af54ce0da8170ef5260b3f1b30819b25f6cd60a",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+      "conversionSha256": "b9c4c51d1f73db8d4619940ed024bb0fbba49f34b3eea091257ea68ab3b3106c",
+      "descriptorSha256": "721edfd1d09882466b425ef61bbce4da70769140f3ac1571125ddf0f4bb6cb9e",
+      "semanticHandles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "override.slam",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      }
+    },
+    "license": {
+      "name": "Filmie World Blackout asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.cyber-console",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "override.slam",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.deck",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.display_arm",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.display_center",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.display_frame",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.display_left_frame",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.display_right_frame",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.keyboard",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_bot",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_mid",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.keystrip_top",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.lever_housing",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.override_grip",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.override_lever",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.pedestal_trim",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "override.slam",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "screen.tilt",
+          "kind": "control-target",
+          "nodeIndex": 5,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [
+            0,
+            -0.11704624933829402,
+            1.3252599778836407
+          ],
+          "rotation": [
+            0.9986295347545738,
+            0.05233595624294382,
+            0,
+            0
+          ]
+        },
+        "1": {
+          "position": [
+            -0.515932633569242,
+            -0.03359035993213431,
+            1.323976462522457
+          ],
+          "rotation": [
+            0.976807083442103,
+            0.051192290031144935,
+            -0.010881257153034717,
+            0.2076267550713758
+          ]
+        },
+        "2": {
+          "position": [
+            -0.52,
+            -0.024504950331736344,
+            1.3249313775505822
+          ],
+          "rotation": [
+            0.976807083442103,
+            0.051192290031144935,
+            -0.010881257153034717,
+            0.2076267550713758
+          ]
+        },
+        "3": {
+          "position": [
+            0.515932633569242,
+            -0.03359035993213431,
+            1.323976462522457
+          ],
+          "rotation": [
+            0.976807083442103,
+            0.051192290031144935,
+            0.010881257153034717,
+            -0.2076267550713758
+          ]
+        },
+        "4": {
+          "position": [
+            0.52,
+            -0.024504950331736344,
+            1.3249313775505822
+          ],
+          "rotation": [
+            0.976807083442103,
+            0.051192290031144935,
+            0.010881257153034717,
+            -0.2076267550713758
+          ]
+        },
+        "5": {
+          "position": [
+            0,
+            -0.10511198659387475,
+            1.3265143194428526
+          ],
+          "rotation": [
+            0.9986295347545738,
+            0.05233595624294382,
+            0,
+            0
+          ]
+        },
+        "6": {
+          "position": [
+            0,
+            -0.1699796935928425,
+            1.092010203085173
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "7": {
+          "position": [
+            0.04,
+            0.21921297380651325,
+            0.9203883290638978
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "8": {
+          "position": [
+            0.04,
+            0.16451426956125823,
+            0.9261373945436188
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "9": {
+          "position": [
+            0.04,
+            0.10981556531600317,
+            0.9318864600233396
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "10": {
+          "position": [
+            0.04,
+            0.16399162724491995,
+            0.9211647850667773
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "11": {
+          "position": [
+            -0.44,
+            0.22611538083451063,
+            1.0931176835039387
+          ],
+          "rotation": [
+            0.963630453208623,
+            -0.26723837607825685,
+            0,
+            0
+          ]
+        },
+        "12": {
+          "position": [
+            -0.44,
+            0.1849123348417063,
+            1.0245442994477696
+          ],
+          "rotation": [
+            0.963630453208623,
+            -0.26723837607825685,
+            0,
+            0
+          ]
+        },
+        "13": {
+          "position": [
+            -0.44,
+            0.17550477314761748,
+            0.935037328864625
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "14": {
+          "position": [
+            0,
+            0.03,
+            0.89
+          ],
+          "rotation": [
+            0.9986295347545738,
+            -0.05233595624294383,
+            0,
+            0
+          ]
+        },
+        "15": {
+          "position": [
+            0,
+            0,
+            0.07
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "16": {
+          "position": [
+            0,
+            0,
+            0.43
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "override-slam",
+            "type": "revolute",
+            "parent": "part.lever_housing",
+            "child": "part.override_lever",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.2,
+              "upper": 1.15
+            },
+            "defaultValue": 0,
+            "control": "override.slam"
+          },
+          {
+            "id": "screen-tilt",
+            "type": "revolute",
+            "parent": "part.display_arm",
+            "child": "part.display_center",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": -0.4,
+              "upper": 0.4
+            },
+            "defaultValue": 0,
+            "control": "screen.tilt"
+          }
+        ],
+        "controls": [
+          {
+            "id": "override.slam",
+            "handle": "override.slam",
+            "channel": "rotation",
+            "joints": [
+              "override-slam"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "screen.tilt",
+            "handle": "screen.tilt",
+            "channel": "rotation",
+            "joints": [
+              "screen-tilt"
+            ],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "chassis.obsidian",
+          "name": "chassis.obsidian"
+        },
+        {
+          "id": "glow.cyan",
+          "name": "glow.cyan"
+        },
+        {
+          "id": "glow.holo",
+          "name": "glow.holo"
+        },
+        {
+          "id": "glow.override",
+          "name": "glow.override"
+        },
+        {
+          "id": "trim.steel",
+          "name": "trim.steel"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-world-blackout",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "prop.power-reactor",
+    "version": "1.0.0",
+    "type": "model",
+    "sourceUri": "../world-blackout/assets/artifacts/cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c.glb",
+    "contentHash": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+    "metadata": {
+      "proceduralDefinitionSha256": "c02c9a4f108c806c55cbca9b466e1e929df80c66bc858c936d5230fc6e838ad9",
+      "proceduralBuilderVersion": "2",
+      "proceduralKind": "articulated-assembly",
+      "sourceFormat": "glb",
+      "sourceSha256": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+      "conversionSha256": "cbdd4e2192c9ce112e195242466403a51cf58bb4618ddfd8e3a28e2d85b5dc2c",
+      "descriptorSha256": "a2c4b972ae646989f948c968d5239d1341b3a647e54e57384e867abadc81b20d",
+      "semanticHandles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "gimbal.outer",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      }
+    },
+    "license": {
+      "name": "Filmie World Blackout asset",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "filmie-world-blackout"
+    },
+    "descriptor": {
+      "schemaVersion": 1,
+      "assetId": "prop.power-reactor",
+      "assetVersion": "1.0.0",
+      "handles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 1
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 0
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 3
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 4
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 5
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 7
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 8
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 9
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 10
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 11
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 13
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 14
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 16
+          },
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "target": {
+            "nodeIndex": 15
+          },
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 6
+          },
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 12
+          },
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "target": {
+            "nodeIndex": 2
+          },
+          "space": "local"
+        }
+      ],
+      "capabilities": {
+        "verified": [
+          "procedural-geometry",
+          "articulation"
+        ],
+        "unsupported": [],
+        "unknown": [],
+        "assetClass": "prop",
+        "requirements": [
+          "articulation"
+        ],
+        "mappings": [
+          {
+            "capability": "articulation",
+            "handle": "gimbal.outer",
+            "required": true,
+            "space": "local"
+          }
+        ]
+      },
+      "resolvedHandles": [
+        {
+          "id": "part.control_rod",
+          "kind": "node",
+          "nodeIndex": 2,
+          "space": "local"
+        },
+        {
+          "id": "part.control_rod_tip",
+          "kind": "node",
+          "nodeIndex": 1,
+          "space": "local"
+        },
+        {
+          "id": "part.core_sphere",
+          "kind": "node",
+          "nodeIndex": 0,
+          "space": "local"
+        },
+        {
+          "id": "part.crown",
+          "kind": "node",
+          "nodeIndex": 3,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_bot",
+          "kind": "node",
+          "nodeIndex": 4,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_fin_top",
+          "kind": "node",
+          "nodeIndex": 5,
+          "space": "local"
+        },
+        {
+          "id": "part.inner_gimbal",
+          "kind": "node",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_cross",
+          "kind": "node",
+          "nodeIndex": 7,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_east",
+          "kind": "node",
+          "nodeIndex": 8,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_north",
+          "kind": "node",
+          "nodeIndex": 9,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_south",
+          "kind": "node",
+          "nodeIndex": 10,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_fin_west",
+          "kind": "node",
+          "nodeIndex": 11,
+          "space": "local"
+        },
+        {
+          "id": "part.outer_gimbal",
+          "kind": "node",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_left",
+          "kind": "node",
+          "nodeIndex": 13,
+          "space": "local"
+        },
+        {
+          "id": "part.pillar_right",
+          "kind": "node",
+          "nodeIndex": 14,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth",
+          "kind": "node",
+          "nodeIndex": 16,
+          "space": "local"
+        },
+        {
+          "id": "part.plinth_glow",
+          "kind": "node",
+          "nodeIndex": 15,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.inner",
+          "kind": "control-target",
+          "nodeIndex": 6,
+          "space": "local"
+        },
+        {
+          "id": "gimbal.outer",
+          "kind": "control-target",
+          "nodeIndex": 12,
+          "space": "local"
+        },
+        {
+          "id": "rods.drop",
+          "kind": "control-target",
+          "nodeIndex": 2,
+          "space": "local"
+        }
+      ],
+      "restTransforms": {
+        "0": {
+          "position": [
+            0,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "1": {
+          "position": [
+            0,
+            0,
+            3.17
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "2": {
+          "position": [
+            0,
+            0,
+            3.9499999999999997
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "3": {
+          "position": [
+            0,
+            0,
+            4.63
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "position": [
+            0,
+            0,
+            3.4000000000000004
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0.7071067811865475,
+            0
+          ]
+        },
+        "5": {
+          "position": [
+            0,
+            0,
+            1.3600000000000003
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0.7071067811865475,
+            0
+          ]
+        },
+        "6": {
+          "position": [
+            0,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0.7071067811865475,
+            0
+          ]
+        },
+        "7": {
+          "position": [
+            0,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0,
+            0.7071067811865475
+          ]
+        },
+        "8": {
+          "position": [
+            1.5,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "9": {
+          "position": [
+            0,
+            1.5,
+            2.3800000000000003
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0,
+            0.7071067811865475
+          ]
+        },
+        "10": {
+          "position": [
+            0,
+            -1.5,
+            2.3800000000000003
+          ],
+          "rotation": [
+            0.7071067811865476,
+            0,
+            0,
+            0.7071067811865475
+          ]
+        },
+        "11": {
+          "position": [
+            -1.5,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "12": {
+          "position": [
+            0,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "13": {
+          "position": [
+            -1.95,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "14": {
+          "position": [
+            1.95,
+            0,
+            2.3800000000000003
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "15": {
+          "position": [
+            0,
+            0,
+            0.4
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "16": {
+          "position": [
+            0,
+            0,
+            0.18
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "articulation": {
+        "joints": [
+          {
+            "id": "inner-spin",
+            "type": "continuous",
+            "parent": "part.outer_gimbal",
+            "child": "part.inner_gimbal",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "gimbal.inner"
+          },
+          {
+            "id": "outer-spin",
+            "type": "continuous",
+            "parent": "part.plinth",
+            "child": "part.outer_gimbal",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "defaultValue": 0,
+            "control": "gimbal.outer"
+          },
+          {
+            "id": "rod-slam",
+            "type": "prismatic",
+            "parent": "part.crown",
+            "child": "part.control_rod",
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "parentTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "childTransform": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "limits": {
+              "lower": 0,
+              "upper": 1.15
+            },
+            "defaultValue": 0,
+            "control": "rods.drop"
+          }
+        ],
+        "controls": [
+          {
+            "id": "gimbal.inner",
+            "handle": "gimbal.inner",
+            "channel": "rotation",
+            "joints": [
+              "inner-spin"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "gimbal.outer",
+            "handle": "gimbal.outer",
+            "channel": "rotation",
+            "joints": [
+              "outer-spin"
+            ],
+            "defaultValue": 0
+          },
+          {
+            "id": "rods.drop",
+            "handle": "rods.drop",
+            "channel": "position",
+            "joints": [
+              "rod-slam"
+            ],
+            "defaultValue": 0
+          }
+        ]
+      },
+      "colliders": [],
+      "sockets": [],
+      "materials": [
+        {
+          "id": "reactor.amber",
+          "name": "reactor.amber"
+        },
+        {
+          "id": "reactor.copper",
+          "name": "reactor.copper"
+        },
+        {
+          "id": "reactor.cyan",
+          "name": "reactor.cyan"
+        },
+        {
+          "id": "reactor.steel",
+          "name": "reactor.steel"
+        }
+      ],
+      "rig": {
+        "skeletons": 0,
+        "bones": 0,
+        "rootNodes": []
+      },
+      "provenance": {
+        "source": "filmie-world-blackout",
+        "notes": []
+      }
+    }
+  },
+  {
+    "assetId": "audio.overclocked-bed",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/overclocked-bed.wav",
+    "contentHash": "8ef6aa33fae47c622ee397bfc6fd46fee8f917c713593132d74fa65a628c7253",
+    "metadata": {
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "license": {
+      "name": "Filmie Overclocked audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Synthesized for OVERCLOCKED teaser trailer"
+    }
+  },
+  {
+    "assetId": "audio.overclocked-sfx",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/overclocked-sfx.wav",
+    "contentHash": "bf5bb2e347d5e00f0f133ee2a6e55e402a3ac8de1ebb6ed86641802593f14954",
+    "metadata": {
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "license": {
+      "name": "Filmie Overclocked audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Synthesized for OVERCLOCKED teaser trailer"
+    }
+  },
+  {
+    "assetId": "audio.vo-julian-1",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/vo-julian-1.wav",
+    "contentHash": "c5d68b6061342ef0fdd6fd65a527ce6937781938fd6a2a4ab913ac2d5afe12c0",
+    "metadata": {
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "license": {
+      "name": "Filmie Overclocked audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Synthesized for OVERCLOCKED teaser trailer"
+    }
+  },
+  {
+    "assetId": "audio.vo-ai",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/vo-ai.wav",
+    "contentHash": "9f1f93cdc84e8ba328c60090b8d8aa4365652e95d6871bb3590ca5b5587f04f0",
+    "metadata": {
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "license": {
+      "name": "Filmie Overclocked audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Synthesized for OVERCLOCKED teaser trailer"
+    }
+  },
+  {
+    "assetId": "audio.vo-julian-2",
+    "version": "1.0.0",
+    "type": "audio",
+    "sourceUri": "assets/audio/vo-julian-2.wav",
+    "contentHash": "bac2e371751ab752249b2bd51642f3c1337a398f087e7754df214dc130e552f3",
+    "metadata": {
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "license": {
+      "name": "Filmie Overclocked audio",
+      "restrictions": []
+    },
+    "provenance": {
+      "source": "Synthesized for OVERCLOCKED teaser trailer"
+    }
+  }
+]

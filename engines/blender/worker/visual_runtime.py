@@ -58,6 +58,30 @@ def build_material(spec):
         alpha_node.name = "Filmie Opacity"
         alpha_node.outputs[0].default_value = spec.get("opacity", 1.0)
         tree.links.new(alpha_node.outputs[0], shader.inputs["Alpha"])
+    fresnel = spec.get("fresnelFade")
+    if (fresnel or "opacityKeys" in spec or spec.get("opacity", 1.0) < 1.0) and hasattr(material, "surface_render_method"):
+        material.surface_render_method = "BLENDED"
+    if fresnel:
+        layer_weight = tree.nodes.new("ShaderNodeLayerWeight")
+        layer_weight.inputs["Blend"].default_value = float(fresnel.get("blend", 0.5))
+        invert = tree.nodes.new("ShaderNodeMath")
+        invert.operation = "SUBTRACT"
+        invert.inputs[0].default_value = 1.0
+        tree.links.new(layer_weight.outputs["Facing"], invert.inputs[1])
+        power = tree.nodes.new("ShaderNodeMath")
+        power.operation = "POWER"
+        power.use_clamp = True
+        power.inputs[1].default_value = float(fresnel.get("power", 2.0))
+        tree.links.new(invert.outputs[0], power.inputs[0])
+        fade_mul = tree.nodes.new("ShaderNodeMath")
+        fade_mul.operation = "MULTIPLY"
+        fade_mul.use_clamp = True
+        if alpha_node is not None:
+            tree.links.new(alpha_node.outputs[0], fade_mul.inputs[0])
+        else:
+            fade_mul.inputs[0].default_value = float(spec.get("opacity", 1.0))
+        tree.links.new(power.outputs[0], fade_mul.inputs[1])
+        tree.links.new(fade_mul.outputs[0], shader.inputs["Alpha"])
     if "emissionKeys" in spec:
         emit_color = tree.nodes.new("ShaderNodeRGB")
         emit_color.name = "Filmie Emission Color"

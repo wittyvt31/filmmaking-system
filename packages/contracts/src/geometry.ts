@@ -160,6 +160,18 @@ export const MeshShapeSchema = z
       .strict(),
     z
       .object({
+        kind: z.literal('text'),
+        body: z.string().min(1).max(512),
+        size: length.default(0.25),
+        extrude: z.number().min(0).max(10).default(0),
+        alignX: z.enum(['left', 'center', 'right']).default('center'),
+        alignY: z.enum(['top', 'center', 'bottom']).default('center'),
+        letterSpacing: z.number().min(0.5).max(5).default(1),
+        lineSpacing: z.number().min(0.5).max(5).default(1),
+      })
+      .strict(),
+    z
+      .object({
         kind: z.literal('indexed'),
         vertices: z.array(point).min(3).max(16384),
         triangles: z

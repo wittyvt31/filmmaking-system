@@ -64,6 +64,13 @@ const surface = {
     })
     .strict()
     .optional(),
+  fresnelFade: z
+    .object({
+      power: z.number().min(0.1).max(16).default(2),
+      blend: fraction.default(0.5),
+    })
+    .strict()
+    .optional(),
 };
 
 export const MaterialSchema = z

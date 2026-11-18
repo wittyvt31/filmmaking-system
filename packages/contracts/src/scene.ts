@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { ImportedMaterialsSchema } from './geometry.js';
 import { AssetVersionReferenceSchema, StableIdSchema } from './identifiers.js';
 import {
   CharcoalStyleOverridesSchema,
@@ -254,6 +255,7 @@ export const ShotSceneSchema = z
             id: StableIdSchema,
             asset: AssetVersionReferenceSchema,
             transform: SceneTransformSchema,
+            materialOverrides: ImportedMaterialsSchema.optional(),
           })
           .strict(),
       )
@@ -381,6 +383,57 @@ export const ShotSceneSchema = z
         });
       entityIds.add(entity.id);
     }
+    const worldMaterials = new Set(
+      (scene.world?.materials ?? []).map((material) => material.id),
+    );
+    scene.props.forEach((prop, index) => {
+      const overrides = prop.materialOverrides;
+      if (!overrides) return;
+      if (
+        overrides.mode === 'all' &&
+        !worldMaterials.has(overrides.materialId)
+      ) {
+        context.addIssue({
+          code: 'custom',
+          path: ['props', index, 'materialOverrides', 'materialId'],
+          message: `Unknown material "${overrides.materialId}"`,
+        });
+      }
+      if (overrides.mode === 'slots') {
+        const slots = new Set<string>();
+        overrides.slots.forEach((slot, slotIndex) => {
+          if (slots.has(slot.source)) {
+            context.addIssue({
+              code: 'custom',
+              path: [
+                'props',
+                index,
+                'materialOverrides',
+                'slots',
+                slotIndex,
+                'source',
+              ],
+              message: 'Duplicate source material slot name',
+            });
+          }
+          slots.add(slot.source);
+          if (!worldMaterials.has(slot.materialId)) {
+            context.addIssue({
+              code: 'custom',
+              path: [
+                'props',
+                index,
+                'materialOverrides',
+                'slots',
+                slotIndex,
+                'materialId',
+              ],
+              message: `Unknown material "${slot.materialId}"`,
+            });
+          }
+        });
+      }
+    });
   });
 
 export type ShotScene = z.infer<typeof ShotSceneSchema>;

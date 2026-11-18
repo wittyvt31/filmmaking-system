@@ -12,7 +12,7 @@ import {
 } from '@filmmaking/contracts';
 import type { CompiledTimeline } from '@filmmaking/timeline';
 
-export const ASSEMBLY_IMPLEMENTATION_VERSION = 'ffmpeg-timeline-v7';
+export const ASSEMBLY_IMPLEMENTATION_VERSION = 'ffmpeg-timeline-v8';
 
 export interface MediaAssetInput {
   assetId: string;
@@ -357,9 +357,21 @@ function buildAssemblyArgs(
       );
     inputArgs.push('-i', resolve(artifact));
     const label = `v${segmentIndex}`;
-    filterSegments.push(
-      `[${inputIndex}:v]settb=AVTB,setpts=PTS-STARTPTS[${label}]`,
-    );
+    const clipFilters = ['settb=AVTB', 'setpts=PTS-STARTPTS'];
+    const fadeColor = clip.fadeColor ?? '#000000';
+    if (clip.fadeInFrames && clip.fadeInFrames > 0) {
+      clipFilters.push(
+        `fade=t=in:st=0:d=${seconds(clip.fadeInFrames, policy)}:color=${fadeColor}`,
+      );
+    }
+    if (clip.fadeOutFrames && clip.fadeOutFrames > 0) {
+      const clipDurationFrames = clip.endFrame - clip.startFrame;
+      const startFrame = Math.max(0, clipDurationFrames - clip.fadeOutFrames);
+      clipFilters.push(
+        `fade=t=out:st=${seconds(startFrame, policy)}:d=${seconds(clip.fadeOutFrames, policy)}:color=${fadeColor}`,
+      );
+    }
+    filterSegments.push(`[${inputIndex}:v]${clipFilters.join(',')}[${label}]`);
     if (overlap > 0) {
       const transition = videoTrack.transitions.find(
         (item) =>

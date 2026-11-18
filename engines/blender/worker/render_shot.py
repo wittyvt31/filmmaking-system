@@ -14,7 +14,7 @@ from mathutils import Euler, Matrix, Quaternion, Vector
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from world_builder import build_world
 from camera_runtime import install_cameras
-from model_import import import_model
+from model_import import import_model, instantiate_with_materials
 from visual_runtime import animate_materials, apply_material_style, configure_environment
 from physics_backend import apply_physics_bake
 from animation_curves import action_fcurves, motion_blend, sample_track
@@ -366,9 +366,15 @@ def create_scene(spec):
             animate_light(light_spec, light_object, light_data, int(spec["durationFrames"]))
 
     world_entities = {}
+    world_materials = {}
     if "world" in spec:
         world = build_world(scene, spec["world"], instantiate_asset, spec.get("worldCache"))
         world_entities = {obj["filmie_entity_id"]: obj for obj in world.all_objects if obj.get("filmie_entity_id")}
+        world_materials = {
+            mat.get("filmie_material_id"): mat
+            for mat in bpy.data.materials
+            if mat.get("filmie_surface") and mat.get("filmie_material_id")
+        }
         animate_world_entities(spec["world"].get("entities", []), world_entities, int(spec["durationFrames"]))
         animate_materials(spec["world"].get("materials", []), int(spec["durationFrames"]))
     else:
@@ -399,9 +405,15 @@ def create_scene(spec):
         entity_roots[character["id"]] = root
         control_objects[character["id"]] = controls
     for prop in spec["props"]:
-        root, controls = instantiate_asset(
-            prop["asset"], prop["transform"], prop["id"]
-        )
+        if prop.get("materialOverrides"):
+            root, controls = instantiate_with_materials(
+                instantiate_asset, prop["asset"], prop["transform"], prop["id"],
+                None, prop["materialOverrides"], world_materials, return_controls=True,
+            )
+        else:
+            root, controls = instantiate_asset(
+                prop["asset"], prop["transform"], prop["id"]
+            )
         entity_roots[prop["id"]] = root
         control_objects[prop["id"]] = controls
 

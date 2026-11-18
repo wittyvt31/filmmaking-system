@@ -1,0 +1,1729 @@
+{
+  "schemaVersion": 1,
+  "assetId": "prop.macro-eye",
+  "assetVersion": "1.0.0",
+  "kind": "articulated-assembly",
+  "materials": [
+    {
+      "id": "sclera.obsidian",
+      "color": [
+        0.02,
+        0.028,
+        0.04
+      ],
+      "metallic": 0.25,
+      "roughness": 0.14
+    },
+    {
+      "id": "lid.silhouette",
+      "color": [
+        0.015,
+        0.018,
+        0.025
+      ],
+      "metallic": 0.55,
+      "roughness": 0.35
+    },
+    {
+      "id": "iris.cyan",
+      "color": [
+        0.02,
+        0.18,
+        0.28
+      ],
+      "metallic": 0.45,
+      "roughness": 0.18,
+      "emission": {
+        "color": [
+          0.03,
+          0.45,
+          0.72
+        ],
+        "strength": 1.1
+      }
+    },
+    {
+      "id": "blade.obsidian",
+      "color": [
+        0.018,
+        0.024,
+        0.032
+      ],
+      "metallic": 0.82,
+      "roughness": 0.28
+    },
+    {
+      "id": "reflect.cyan",
+      "color": [
+        0.2,
+        0.85,
+        1.0
+      ],
+      "metallic": 0.1,
+      "roughness": 0.12,
+      "emission": {
+        "color": [
+          0.18,
+          0.92,
+          1.0
+        ],
+        "strength": 4.2
+      }
+    },
+    {
+      "id": "pupil.black",
+      "color": [
+        0.001,
+        0.001,
+        0.002
+      ],
+      "metallic": 0.0,
+      "roughness": 0.95
+    }
+  ],
+  "meshes": [
+    {
+      "id": "tiny-hub",
+      "materialId": "pupil.black",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.006,
+          0.006,
+          0.006
+        ]
+      }
+    },
+    {
+      "id": "sclera-mesh",
+      "materialId": "sclera.obsidian",
+      "shape": {
+        "kind": "sphere",
+        "radius": 0.45,
+        "segments": 32,
+        "rings": 20
+      }
+    },
+    {
+      "id": "iris-back-mesh",
+      "materialId": "iris.cyan",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.22,
+        "height": 0.01,
+        "segments": 32
+      }
+    },
+    {
+      "id": "pupil-core-mesh",
+      "materialId": "pupil.black",
+      "shape": {
+        "kind": "cylinder",
+        "radius": 0.045,
+        "height": 0.01,
+        "segments": 24
+      }
+    },
+    {
+      "id": "lid-upper-sweep",
+      "materialId": "lid.silhouette",
+      "shape": {
+        "kind": "sweep",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              -0.58,
+              -0.44,
+              0.08
+            ],
+            [
+              -0.435,
+              -0.3963,
+              0.1544
+            ],
+            [
+              -0.29,
+              -0.365,
+              0.2075
+            ],
+            [
+              -0.145,
+              -0.3463,
+              0.2394
+            ],
+            [
+              0.0,
+              -0.34,
+              0.25
+            ],
+            [
+              0.145,
+              -0.3463,
+              0.2394
+            ],
+            [
+              0.29,
+              -0.365,
+              0.2075
+            ],
+            [
+              0.435,
+              -0.3963,
+              0.1544
+            ],
+            [
+              0.58,
+              -0.44,
+              0.08
+            ]
+          ]
+        },
+        "profile": [
+          [
+            -0.08,
+            -0.05
+          ],
+          [
+            0.14,
+            -0.05
+          ],
+          [
+            0.14,
+            0.09
+          ],
+          [
+            -0.08,
+            0.09
+          ]
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "lid-lower-sweep",
+      "materialId": "lid.silhouette",
+      "shape": {
+        "kind": "sweep",
+        "path": {
+          "kind": "polyline",
+          "points": [
+            [
+              -0.58,
+              -0.44,
+              -0.1
+            ],
+            [
+              -0.435,
+              -0.3963,
+              -0.1612
+            ],
+            [
+              -0.29,
+              -0.365,
+              -0.205
+            ],
+            [
+              -0.145,
+              -0.3463,
+              -0.2312
+            ],
+            [
+              0.0,
+              -0.34,
+              -0.24
+            ],
+            [
+              0.145,
+              -0.3463,
+              -0.2312
+            ],
+            [
+              0.29,
+              -0.365,
+              -0.205
+            ],
+            [
+              0.435,
+              -0.3963,
+              -0.1612
+            ],
+            [
+              0.58,
+              -0.44,
+              -0.1
+            ]
+          ]
+        },
+        "profile": [
+          [
+            -0.08,
+            -0.08
+          ],
+          [
+            0.14,
+            -0.08
+          ],
+          [
+            0.14,
+            0.05
+          ],
+          [
+            -0.08,
+            0.05
+          ]
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aperture-blade-mesh",
+      "materialId": "blade.obsidian",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.095,
+          0.005,
+          0.125
+        ]
+      }
+    },
+    {
+      "id": "reflect-seg-outer",
+      "materialId": "reflect.cyan",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.007,
+          0.006,
+          0.068
+        ]
+      }
+    },
+    {
+      "id": "reflect-seg-mid",
+      "materialId": "reflect.cyan",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.007,
+          0.006,
+          0.058
+        ]
+      }
+    },
+    {
+      "id": "reflect-seg-inner",
+      "materialId": "reflect.cyan",
+      "shape": {
+        "kind": "box",
+        "dimensions": [
+          0.006,
+          0.006,
+          0.048
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "socket_root",
+      "meshId": "tiny-hub",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "eyeball_sclera",
+      "meshId": "sclera-mesh",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "iris_backing",
+      "meshId": "iris-back-mesh",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": -0.455,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "pupil_void",
+      "meshId": "pupil-core-mesh",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": -0.486,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "lid_upper_arch",
+      "meshId": "lid-upper-sweep",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "lid_lower_arch",
+      "meshId": "lid-lower-sweep",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_0",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.185,
+          "y": -0.494,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -0.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_1",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1759,
+          "y": -0.494,
+          "z": 0.0572
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -18.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_2",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1497,
+          "y": -0.494,
+          "z": 0.1087
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -36.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_3",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1087,
+          "y": -0.494,
+          "z": 0.1497
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -54.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_4",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0572,
+          "y": -0.494,
+          "z": 0.1759
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -72.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_5",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0,
+          "y": -0.494,
+          "z": 0.185
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -90.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_6",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0572,
+          "y": -0.494,
+          "z": 0.1759
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -108.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_7",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1087,
+          "y": -0.494,
+          "z": 0.1497
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -126.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_8",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1497,
+          "y": -0.494,
+          "z": 0.1087
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -144.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_9",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1759,
+          "y": -0.494,
+          "z": 0.0572
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -162.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_10",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.185,
+          "y": -0.494,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -180.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_11",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1759,
+          "y": -0.494,
+          "z": -0.0572
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -198.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_12",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1497,
+          "y": -0.494,
+          "z": -0.1087
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -216.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_13",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1087,
+          "y": -0.494,
+          "z": -0.1497
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -234.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_14",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0572,
+          "y": -0.494,
+          "z": -0.1759
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -252.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_15",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0,
+          "y": -0.494,
+          "z": -0.185
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -270.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_16",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0572,
+          "y": -0.494,
+          "z": -0.1759
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -288.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_17",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1087,
+          "y": -0.494,
+          "z": -0.1497
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -306.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_18",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1497,
+          "y": -0.494,
+          "z": -0.1087
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -324.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_0_19",
+      "meshId": "reflect-seg-outer",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1759,
+          "y": -0.494,
+          "z": -0.0572
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -342.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_0",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.132,
+          "y": -0.496,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -0.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_1",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1189,
+          "y": -0.496,
+          "z": 0.0573
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -25.714,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_2",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0823,
+          "y": -0.496,
+          "z": 0.1032
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -51.429,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_3",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0294,
+          "y": -0.496,
+          "z": 0.1287
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -77.143,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_4",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0294,
+          "y": -0.496,
+          "z": 0.1287
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -102.857,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_5",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0823,
+          "y": -0.496,
+          "z": 0.1032
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -128.571,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_6",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1189,
+          "y": -0.496,
+          "z": 0.0573
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -154.286,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_7",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.132,
+          "y": -0.496,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -180.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_8",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.1189,
+          "y": -0.496,
+          "z": -0.0573
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -205.714,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_9",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0823,
+          "y": -0.496,
+          "z": -0.1032
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -231.429,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_10",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0294,
+          "y": -0.496,
+          "z": -0.1287
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -257.143,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_11",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0294,
+          "y": -0.496,
+          "z": -0.1287
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -282.857,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_12",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0823,
+          "y": -0.496,
+          "z": -0.1032
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -308.571,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_1_13",
+      "meshId": "reflect-seg-mid",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.1189,
+          "y": -0.496,
+          "z": -0.0573
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -334.286,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_0",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.082,
+          "y": -0.498,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -0.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_1",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0663,
+          "y": -0.498,
+          "z": 0.0482
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -36.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_2",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0253,
+          "y": -0.498,
+          "z": 0.078
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -72.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_3",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0253,
+          "y": -0.498,
+          "z": 0.078
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -108.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_4",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0663,
+          "y": -0.498,
+          "z": 0.0482
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -144.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_5",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.082,
+          "y": -0.498,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -180.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_6",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0663,
+          "y": -0.498,
+          "z": -0.0482
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -216.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_7",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0253,
+          "y": -0.498,
+          "z": -0.078
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -252.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_8",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0253,
+          "y": -0.498,
+          "z": -0.078
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -288.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "refl_2_9",
+      "meshId": "reflect-seg-inner",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0663,
+          "y": -0.498,
+          "z": -0.0482
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -324.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_0",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.135,
+          "y": -0.468,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -0.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_0",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_0",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_1",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0955,
+          "y": -0.4694,
+          "z": 0.0955
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -45.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_1",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_1",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_2",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0,
+          "y": -0.4708,
+          "z": 0.135
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -90.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_2",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_2",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_3",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0955,
+          "y": -0.4722,
+          "z": 0.0955
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -135.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_3",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_3",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_4",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.135,
+          "y": -0.4736,
+          "z": 0.0
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -180.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_4",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_4",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_5",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0955,
+          "y": -0.475,
+          "z": -0.0955
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -225.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_5",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_5",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_6",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": -0.0,
+          "y": -0.4764,
+          "z": -0.135
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -270.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_6",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_6",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_pivot_7",
+      "meshId": "tiny-hub",
+      "parentId": "socket_root",
+      "transform": {
+        "position": {
+          "x": 0.0955,
+          "y": -0.4778,
+          "z": -0.0955
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -315.0,
+          "z": 0
+        },
+        "scale": 1
+      }
+    },
+    {
+      "id": "aperture_blade_7",
+      "meshId": "aperture-blade-mesh",
+      "parentId": "aperture_pivot_7",
+      "transform": {
+        "position": {
+          "x": -0.025,
+          "y": 0.0,
+          "z": 0.048
+        },
+        "rotationDegrees": {
+          "x": 0,
+          "y": -28,
+          "z": 0
+        },
+        "scale": 1
+      }
+    }
+  ],
+  "handles": [
+    {
+      "id": "aperture.0",
+      "kind": "control-target",
+      "partId": "aperture_pivot_0",
+      "space": "local"
+    },
+    {
+      "id": "aperture.1",
+      "kind": "control-target",
+      "partId": "aperture_pivot_1",
+      "space": "local"
+    },
+    {
+      "id": "aperture.2",
+      "kind": "control-target",
+      "partId": "aperture_pivot_2",
+      "space": "local"
+    },
+    {
+      "id": "aperture.3",
+      "kind": "control-target",
+      "partId": "aperture_pivot_3",
+      "space": "local"
+    },
+    {
+      "id": "aperture.4",
+      "kind": "control-target",
+      "partId": "aperture_pivot_4",
+      "space": "local"
+    },
+    {
+      "id": "aperture.5",
+      "kind": "control-target",
+      "partId": "aperture_pivot_5",
+      "space": "local"
+    },
+    {
+      "id": "aperture.6",
+      "kind": "control-target",
+      "partId": "aperture_pivot_6",
+      "space": "local"
+    },
+    {
+      "id": "aperture.7",
+      "kind": "control-target",
+      "partId": "aperture_pivot_7",
+      "space": "local"
+    }
+  ],
+  "joints": [
+    {
+      "id": "joint-aperture-0",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_0",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.0"
+    },
+    {
+      "id": "joint-aperture-1",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_1",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.1"
+    },
+    {
+      "id": "joint-aperture-2",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_2",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.2"
+    },
+    {
+      "id": "joint-aperture-3",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_3",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.3"
+    },
+    {
+      "id": "joint-aperture-4",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_4",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.4"
+    },
+    {
+      "id": "joint-aperture-5",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_5",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.5"
+    },
+    {
+      "id": "joint-aperture-6",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_6",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.6"
+    },
+    {
+      "id": "joint-aperture-7",
+      "type": "revolute",
+      "parentPartId": "socket_root",
+      "childPartId": "aperture_pivot_7",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits": {
+        "lower": -0.9,
+        "upper": 0.9
+      },
+      "defaultValue": 0.0,
+      "controlId": "aperture.7"
+    }
+  ],
+  "capabilities": {
+    "assetClass": "prop",
+    "requirements": [
+      "articulation"
+    ],
+    "mappings": [
+      {
+        "capability": "articulation",
+        "handle": "aperture.0",
+        "space": "local"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "filmie-overclocked"
+  }
+}
